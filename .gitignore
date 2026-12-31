@@ -1,0 +1,26 @@
+# Local data, models, caches, environments and binaries (NOT committed)
+/data/
+/tools/
+/mtd_vcd/models/
+/mtd_vcd/cache/
+/mtd_vcd/logs/
+*.zip
+*.tar.xz
+*.7z
+
+# Private / legacy data and thesis drafts
+*.docx
+all_videos_manifest_description.csv
+*.bak.csv
+
+# Python / editor / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.tmp
+*.swp

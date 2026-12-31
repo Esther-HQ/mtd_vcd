@@ -1,0 +1,37 @@
+{
+  "keyword_rho": 0.05,
+  "keyword_theta": 0.15,
+  "min_hits": 15,
+  "fp_ratio_threshold": 3.0,
+  "alpha_audio": 0.6,
+  "delta_fp": 0.05,
+  "alpha_vs": 0.6,
+  "alpha_sym": 0.3,
+  "delta_sym": 0.2,
+  "tau_high": 0.16306481394548963,
+  "tau_low": 9.76421994568482e-05,
+  "tau_text_high": 0.1623973088543829,
+  "threshold_diagnostics": {
+    "tau_high_val_recall": 0.9919786096256684,
+    "tau_high_val_fpr": 0.009992853446363883,
+    "tau_low_val_recall": 0.9919786096256684,
+    "tau_low_val_fpr": 0.014416323714236427,
+    "tau_text_high_val_recall": 0.9919786096256684,
+    "tau_text_high_val_fpr": 0.009992853446363883
+  },
+  "split": {
+    "val_sources": 87,
+    "test_sources": 131,
+    "val_queries": 374,
+    "test_queries": 559
+  },
+  "fixed": {
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "distinct_field_weight": 2.0,
+    "dense_model": "all-MiniLM-L6-v2",
+    "seq_len": 128,
+    "gap_penalty": 0.25,
+    "vision_model": "Qwen2.5-VL-3B-Instruct-bf16"
+  }
+}

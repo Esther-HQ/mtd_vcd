@@ -1,0 +1,3 @@
+﻿config,repeats,n_queries,stage1_ms_median,stage1_ms_mean,stage1_ms_p95,stage2_ms_median,stage2_ms_mean,stage2_ms_p95,total_ms_median,total_ms_mean,total_ms_p95,avg_candidates,median_candidates
+keyword_filter,7,559,0.0513,0.0628,0.1498,0.0637,0.0726,0.1126,0.1202,0.1354,0.2494,4.905,3.0
+no_filter_full_rerank,7,559,0.0011,0.0012,0.0015,0.0724,0.0788,0.107,0.0736,0.0801,0.1085,218.0,218.0

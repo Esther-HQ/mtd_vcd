@@ -1,0 +1,25 @@
+# Tested with Python 3.9.21 and CUDA 12.8 (RTX 4090).
+# Install a PyTorch build matching your driver first if needed, e.g.:
+#   pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.3
+tokenizers==0.22.1
+safetensors==0.6.2
+accelerate==1.10.1
+qwen-vl-utils==0.0.14
+sentence-transformers==5.1.2
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+silero-vad==6.3
+onnxruntime==1.19.2
+scenedetect==0.6.7.1
+rank-bm25==0.2.2
+snowballstemmer==3.2.1
+soundfile==0.13.1
+av==15.1.0
+numpy==2.0.2
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.9.4

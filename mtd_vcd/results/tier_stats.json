@@ -1,0 +1,29 @@
+{
+  "test_queries": 559,
+  "true_source_tiers": {
+    "same_source": 556,
+    "non_source": 3
+  },
+  "same_source_recall_at_tau_high": 0.9946332737030411,
+  "false_positive_rate_at_tau_high": 0.011557834513573449,
+  "negative_pending_rate": 0.004839121868379183,
+  "top1_fp_count": 22,
+  "top1_pending_count": 0,
+  "top1_flagged_count": 22,
+  "top1_flagged_fp_count": 15,
+  "top1_flagged_correct_count": 7,
+  "top1_flagged_pending_count": 22,
+  "top1_flag_rate": 0.03935599284436494,
+  "top1_flag_precision_as_error": 0.6818181818181818,
+  "top1_fp_flag_coverage": 0.6818181818181818,
+  "top1_flag_rate_among_pending": 0.0,
+  "top1_flagged_is_error_rate": 0.6818181818181818,
+  "candidate_total": 2742,
+  "candidate_pending_total": 587,
+  "candidate_flagged_total": 949,
+  "candidate_flagged_pending_count": 3,
+  "flag_rate_among_candidates": 0.3460977388767323,
+  "flag_rate_among_pending_candidates": 0.005110732538330494,
+  "candidate_flagged_non_source_count": 940,
+  "flag_precision_among_flagged_candidates": 0.9905163329820864
+}

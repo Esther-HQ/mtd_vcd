@@ -1,0 +1,84 @@
+{
+  "n_rows": 1151,
+  "n_refs": 218,
+  "n_queries": 933,
+  "n_queries_static": 633,
+  "n_queries_temporal": 300,
+  "query_types": {
+    "blur_sigma5": 88,
+    "bright_p30": 96,
+    "contrast_150": 82,
+    "h264_crf45": 74,
+    "rotate_5": 86,
+    "saturation_50": 98,
+    "speed_0_75x": 100,
+    "speed_1_5x": 100,
+    "trim_70pct": 100,
+    "watermark_pip": 109
+  },
+  "query_families": {
+    "encoding": 74,
+    "overlay": 109,
+    "photometric": 276,
+    "spatial_geometry": 86,
+    "spatial_quality": 88,
+    "temporal_speed": 200,
+    "temporal_trim": 100
+  },
+  "splits": {
+    "query_test": 559,
+    "query_val": 374,
+    "ref_test": 131,
+    "ref_val": 87
+  },
+  "categories": {
+    "DIY tutorial": 20,
+    "city tour": 18,
+    "cooking recipe": 20,
+    "fitness workout": 18,
+    "gaming": 19,
+    "history facts": 19,
+    "music live": 13,
+    "nature documentary": 13,
+    "science experiment": 20,
+    "street interview": 20,
+    "travel vlog": 20,
+    "wildlife": 18
+  },
+  "has_audio": {
+    "query_0": 8,
+    "query_1": 925,
+    "ref_0": 2,
+    "ref_1": 216
+  },
+  "no_audio_refs": [
+    "IJacmqipTPY",
+    "NWIHICCRYOs"
+  ],
+  "no_audio_queries": [
+    "IJacmqipTPY_h264_crf45",
+    "IJacmqipTPY_watermark_pip",
+    "IJacmqipTPY_contrast_150",
+    "NWIHICCRYOs_saturation_50",
+    "NWIHICCRYOs_h264_crf45",
+    "NWIHICCRYOs_bright_p30",
+    "IJacmqipTPY_trim_70pct",
+    "NWIHICCRYOs_speed_0_75x"
+  ],
+  "total_duration_hours": 21.679,
+  "disk_inventory": {
+    "raw_videos": 218,
+    "variants": 633,
+    "variants_temporal": 300
+  },
+  "family_labels": {
+    "encoding": "平台/编码",
+    "photometric": "颜色/光度",
+    "spatial_quality": "空间/画质",
+    "spatial_geometry": "空间/几何",
+    "overlay": "叠加/水印",
+    "temporal_speed": "时间/变速",
+    "temporal_trim": "时间/裁剪"
+  },
+  "normalized_at": "2026-12-27 15:59:46"
+}

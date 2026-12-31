@@ -1,0 +1,560 @@
+﻿video_id,source_id,variant_type,family,category,split,true_ref_index,n_candidates,rank,ap,top1_correct,s_vis_true,s_av_true,s_final_true,fp_hit_true,tier_true,top1_ref_index,top1_source_id,top1_score,top1_s_av,top1_fp_hit,top1_tier,hallucination_flag,n_pending_candidates,n_flagged_candidates
+7BeNkaIqmco_h264_crf45,7BeNkaIqmco,h264_crf45,encoding,street interview,test,35,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,35,7BeNkaIqmco,1.050000,1.000000,1,same_source,0,2,2
+7BeNkaIqmco_saturation_50,7BeNkaIqmco,saturation_50,photometric,street interview,test,35,14,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,35,7BeNkaIqmco,1.050000,1.000000,1,same_source,0,1,1
+7BeNkaIqmco_blur_sigma5,7BeNkaIqmco,blur_sigma5,spatial_quality,street interview,test,35,15,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,35,7BeNkaIqmco,1.050000,1.000000,1,same_source,0,3,2
+z3gKlcITj3c_watermark_pip,z3gKlcITj3c,watermark_pip,overlay,street interview,test,213,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,213,z3gKlcITj3c,1.050000,1.000000,1,same_source,0,1,0
+z3gKlcITj3c_contrast_150,z3gKlcITj3c,contrast_150,photometric,street interview,test,213,9,1,1.0,1,0.979849,0.991939,1.041536,1,same_source,213,z3gKlcITj3c,1.041536,0.991939,1,same_source,0,1,0
+z3gKlcITj3c_h264_crf45,z3gKlcITj3c,h264_crf45,encoding,street interview,test,213,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,213,z3gKlcITj3c,1.050000,1.000000,1,same_source,0,1,0
+95_XPWO479M_rotate_5,95_XPWO479M,rotate_5,spatial_geometry,street interview,test,46,9,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,46,95_XPWO479M,1.050000,1.000000,1,same_source,0,1,0
+95_XPWO479M_contrast_150,95_XPWO479M,contrast_150,photometric,street interview,test,46,9,1,1.0,1,1.000000,0.900381,0.945400,1,same_source,46,95_XPWO479M,0.945400,0.900381,1,same_source,0,4,0
+95_XPWO479M_watermark_pip,95_XPWO479M,watermark_pip,overlay,street interview,test,46,10,1,1.0,1,1.000000,0.939031,0.985982,1,same_source,46,95_XPWO479M,0.985982,0.939031,1,same_source,0,1,0
+oWOsJFGlaJ0_blur_sigma5,oWOsJFGlaJ0,blur_sigma5,spatial_quality,street interview,test,185,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,185,oWOsJFGlaJ0,1.050000,1.000000,1,same_source,0,3,6
+oWOsJFGlaJ0_h264_crf45,oWOsJFGlaJ0,h264_crf45,encoding,street interview,test,185,4,1,1.0,1,1.000000,0.952382,1.000002,1,same_source,185,oWOsJFGlaJ0,1.000002,0.952382,1,same_source,0,1,1
+oWOsJFGlaJ0_watermark_pip,oWOsJFGlaJ0,watermark_pip,overlay,street interview,test,185,16,1,1.0,1,1.000000,0.994233,1.043945,1,same_source,185,oWOsJFGlaJ0,1.043945,0.994233,1,same_source,0,0,12
+NrBdfuRUAkk_contrast_150,NrBdfuRUAkk,contrast_150,photometric,street interview,test,92,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,92,NrBdfuRUAkk,1.050000,1.000000,1,same_source,0,1,7
+NrBdfuRUAkk_watermark_pip,NrBdfuRUAkk,watermark_pip,overlay,street interview,test,92,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,92,NrBdfuRUAkk,1.050000,1.000000,1,same_source,0,1,8
+NrBdfuRUAkk_blur_sigma5,NrBdfuRUAkk,blur_sigma5,spatial_quality,street interview,test,92,9,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,92,NrBdfuRUAkk,1.050000,1.000000,1,same_source,0,1,6
+WsTCsInh5d4_blur_sigma5,WsTCsInh5d4,blur_sigma5,spatial_quality,street interview,test,119,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,119,WsTCsInh5d4,1.050000,1.000000,1,same_source,0,3,0
+WsTCsInh5d4_bright_p30,WsTCsInh5d4,bright_p30,photometric,street interview,test,119,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,119,WsTCsInh5d4,1.050000,1.000000,1,same_source,0,1,0
+WsTCsInh5d4_saturation_50,WsTCsInh5d4,saturation_50,photometric,street interview,test,119,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,119,WsTCsInh5d4,1.050000,1.000000,1,same_source,0,2,0
+G_rZ7vbcd7Y_watermark_pip,G_rZ7vbcd7Y,watermark_pip,overlay,street interview,test,71,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,71,G_rZ7vbcd7Y,1.050000,1.000000,1,same_source,0,1,0
+G_rZ7vbcd7Y_bright_p30,G_rZ7vbcd7Y,bright_p30,photometric,street interview,test,71,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,71,G_rZ7vbcd7Y,1.050000,1.000000,1,same_source,0,0,0
+G_rZ7vbcd7Y_saturation_50,G_rZ7vbcd7Y,saturation_50,photometric,street interview,test,71,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,71,G_rZ7vbcd7Y,1.050000,1.000000,1,same_source,0,0,0
+p1ipTOSixjM_h264_crf45,p1ipTOSixjM,h264_crf45,encoding,street interview,test,186,3,1,1.0,1,1.000000,0.708271,0.743685,1,same_source,186,p1ipTOSixjM,0.743685,0.708271,1,same_source,0,1,0
+p1ipTOSixjM_contrast_150,p1ipTOSixjM,contrast_150,photometric,street interview,test,186,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,186,p1ipTOSixjM,1.050000,1.000000,1,same_source,0,3,0
+p1ipTOSixjM_bright_p30,p1ipTOSixjM,bright_p30,photometric,street interview,test,186,4,218,0.0045871559633027525,0,,,,0,non_source,85,K_Ndk6gPy0M,0.666747,0.666747,0,same_source,0,0,0
+wrScA3O5RV0_blur_sigma5,wrScA3O5RV0,blur_sigma5,spatial_quality,street interview,test,208,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,208,wrScA3O5RV0,1.050000,1.000000,1,same_source,0,0,0
+wrScA3O5RV0_rotate_5,wrScA3O5RV0,rotate_5,spatial_geometry,street interview,test,208,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,208,wrScA3O5RV0,1.050000,1.000000,1,same_source,0,0,0
+wrScA3O5RV0_h264_crf45,wrScA3O5RV0,h264_crf45,encoding,street interview,test,208,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,208,wrScA3O5RV0,1.050000,1.000000,1,same_source,0,0,0
+7mqV-DdhKLU_bright_p30,7mqV-DdhKLU,bright_p30,photometric,street interview,test,40,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,40,7mqV-DdhKLU,1.050000,1.000000,1,same_source,0,0,0
+7mqV-DdhKLU_watermark_pip,7mqV-DdhKLU,watermark_pip,overlay,street interview,test,40,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,40,7mqV-DdhKLU,1.050000,1.000000,1,same_source,0,3,3
+7mqV-DdhKLU_rotate_5,7mqV-DdhKLU,rotate_5,spatial_geometry,street interview,test,40,23,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,40,7mqV-DdhKLU,1.050000,1.000000,1,same_source,0,1,5
+hE4a7TMFsmc_watermark_pip,hE4a7TMFsmc,watermark_pip,overlay,street interview,test,163,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,163,hE4a7TMFsmc,1.050000,1.000000,1,same_source,0,3,1
+hE4a7TMFsmc_bright_p30,hE4a7TMFsmc,bright_p30,photometric,street interview,test,163,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,163,hE4a7TMFsmc,1.050000,1.000000,1,same_source,0,2,0
+hE4a7TMFsmc_rotate_5,hE4a7TMFsmc,rotate_5,spatial_geometry,street interview,test,163,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,163,hE4a7TMFsmc,1.050000,1.000000,1,same_source,0,2,0
+3uI5VExg4LU_saturation_50,3uI5VExg4LU,saturation_50,photometric,street interview,test,19,14,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,19,3uI5VExg4LU,1.050000,1.000000,1,same_source,0,4,0
+3uI5VExg4LU_rotate_5,3uI5VExg4LU,rotate_5,spatial_geometry,street interview,test,19,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,19,3uI5VExg4LU,1.050000,1.000000,1,same_source,0,2,0
+3uI5VExg4LU_watermark_pip,3uI5VExg4LU,watermark_pip,overlay,street interview,test,19,13,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,19,3uI5VExg4LU,1.050000,1.000000,1,same_source,0,3,0
+9wSJ4_mZAN4_rotate_5,9wSJ4_mZAN4,rotate_5,spatial_geometry,science experiment,test,49,20,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,49,9wSJ4_mZAN4,1.050000,1.000000,1,same_source,0,13,6
+9wSJ4_mZAN4_h264_crf45,9wSJ4_mZAN4,h264_crf45,encoding,science experiment,test,49,18,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,49,9wSJ4_mZAN4,1.050000,1.000000,1,same_source,0,9,7
+9wSJ4_mZAN4_saturation_50,9wSJ4_mZAN4,saturation_50,photometric,science experiment,test,49,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,49,9wSJ4_mZAN4,1.050000,1.000000,1,same_source,0,0,0
+w3IzYOCsIdE_bright_p30,w3IzYOCsIdE,bright_p30,photometric,science experiment,test,206,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,206,w3IzYOCsIdE,1.050000,1.000000,1,same_source,0,0,0
+w3IzYOCsIdE_contrast_150,w3IzYOCsIdE,contrast_150,photometric,science experiment,test,206,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,206,w3IzYOCsIdE,1.050000,1.000000,1,same_source,0,0,0
+w3IzYOCsIdE_blur_sigma5,w3IzYOCsIdE,blur_sigma5,spatial_quality,science experiment,test,206,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,206,w3IzYOCsIdE,1.050000,1.000000,1,same_source,0,0,0
+6xHbTYCOUMc_watermark_pip,6xHbTYCOUMc,watermark_pip,overlay,science experiment,test,33,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,33,6xHbTYCOUMc,1.050000,1.000000,1,same_source,0,2,0
+6xHbTYCOUMc_bright_p30,6xHbTYCOUMc,bright_p30,photometric,science experiment,test,33,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,33,6xHbTYCOUMc,1.050000,1.000000,1,same_source,0,6,1
+6xHbTYCOUMc_rotate_5,6xHbTYCOUMc,rotate_5,spatial_geometry,science experiment,test,33,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,33,6xHbTYCOUMc,1.050000,1.000000,1,same_source,0,3,0
+05vfNWH3_QM_rotate_5,05vfNWH3_QM,rotate_5,spatial_geometry,science experiment,test,0,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,0,05vfNWH3_QM,1.050000,1.000000,1,same_source,0,0,2
+05vfNWH3_QM_blur_sigma5,05vfNWH3_QM,blur_sigma5,spatial_quality,science experiment,test,0,14,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,0,05vfNWH3_QM,1.050000,1.000000,1,same_source,0,0,11
+05vfNWH3_QM_bright_p30,05vfNWH3_QM,bright_p30,photometric,science experiment,test,0,9,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,0,05vfNWH3_QM,1.050000,1.000000,1,same_source,0,1,5
+ZYqrLi_T0ds_blur_sigma5,ZYqrLi_T0ds,blur_sigma5,spatial_quality,science experiment,test,131,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,131,ZYqrLi_T0ds,1.050000,1.000000,1,same_source,0,0,0
+ZYqrLi_T0ds_h264_crf45,ZYqrLi_T0ds,h264_crf45,encoding,science experiment,test,131,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,131,ZYqrLi_T0ds,1.050000,1.000000,1,same_source,0,0,0
+ZYqrLi_T0ds_rotate_5,ZYqrLi_T0ds,rotate_5,spatial_geometry,science experiment,test,131,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,131,ZYqrLi_T0ds,1.050000,1.000000,1,same_source,0,0,0
+SiTgNVoVLy8_saturation_50,SiTgNVoVLy8,saturation_50,photometric,science experiment,test,110,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,110,SiTgNVoVLy8,1.050000,1.000000,1,same_source,0,0,0
+SiTgNVoVLy8_contrast_150,SiTgNVoVLy8,contrast_150,photometric,science experiment,test,110,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,110,SiTgNVoVLy8,1.050000,1.000000,1,same_source,0,0,0
+SiTgNVoVLy8_h264_crf45,SiTgNVoVLy8,h264_crf45,encoding,science experiment,test,110,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,110,SiTgNVoVLy8,1.050000,1.000000,1,same_source,0,0,0
+xNN1kOHNvQ8_bright_p30,xNN1kOHNvQ8,bright_p30,photometric,science experiment,test,210,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,210,xNN1kOHNvQ8,1.050000,1.000000,1,same_source,0,2,0
+xNN1kOHNvQ8_contrast_150,xNN1kOHNvQ8,contrast_150,photometric,science experiment,test,210,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,210,xNN1kOHNvQ8,1.050000,1.000000,1,same_source,0,0,0
+xNN1kOHNvQ8_rotate_5,xNN1kOHNvQ8,rotate_5,spatial_geometry,science experiment,test,210,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,210,xNN1kOHNvQ8,1.050000,1.000000,1,same_source,0,3,0
+Ipd3YscHOV8_contrast_150,Ipd3YscHOV8,contrast_150,photometric,science experiment,test,78,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,78,Ipd3YscHOV8,1.050000,1.000000,1,same_source,0,0,0
+Ipd3YscHOV8_rotate_5,Ipd3YscHOV8,rotate_5,spatial_geometry,science experiment,test,78,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,78,Ipd3YscHOV8,1.050000,1.000000,1,same_source,0,0,0
+Ipd3YscHOV8_saturation_50,Ipd3YscHOV8,saturation_50,photometric,science experiment,test,78,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,78,Ipd3YscHOV8,1.050000,1.000000,1,same_source,0,2,0
+HftB2QbBfmg_blur_sigma5,HftB2QbBfmg,blur_sigma5,spatial_quality,science experiment,test,72,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,72,HftB2QbBfmg,1.050000,1.000000,1,same_source,0,0,0
+HftB2QbBfmg_watermark_pip,HftB2QbBfmg,watermark_pip,overlay,science experiment,test,72,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,72,HftB2QbBfmg,1.050000,1.000000,1,same_source,0,0,0
+HftB2QbBfmg_contrast_150,HftB2QbBfmg,contrast_150,photometric,science experiment,test,72,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,72,HftB2QbBfmg,1.050000,1.000000,1,same_source,0,0,0
+zBbiaOI28s8_saturation_50,zBbiaOI28s8,saturation_50,photometric,science experiment,test,214,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,214,zBbiaOI28s8,1.050000,1.000000,1,same_source,0,0,0
+zBbiaOI28s8_bright_p30,zBbiaOI28s8,bright_p30,photometric,science experiment,test,214,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,214,zBbiaOI28s8,1.050000,1.000000,1,same_source,0,0,0
+zBbiaOI28s8_rotate_5,zBbiaOI28s8,rotate_5,spatial_geometry,science experiment,test,214,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,214,zBbiaOI28s8,1.050000,1.000000,1,same_source,0,0,0
+F29iQ7FRRSI_bright_p30,F29iQ7FRRSI,bright_p30,photometric,science experiment,test,67,18,1,1.0,1,0.948401,0.948401,0.995821,1,same_source,67,F29iQ7FRRSI,0.995821,0.948401,1,same_source,0,2,14
+F29iQ7FRRSI_rotate_5,F29iQ7FRRSI,rotate_5,spatial_geometry,science experiment,test,67,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,67,F29iQ7FRRSI,1.050000,1.000000,1,same_source,0,3,2
+F29iQ7FRRSI_watermark_pip,F29iQ7FRRSI,watermark_pip,overlay,science experiment,test,67,25,3,0.3333333333333333,0,0.744873,0.744873,0.782117,1,same_source,39,7laYSv1ZObk,1.000000,1.000000,0,same_source,1,0,19
+7dkmP3gSqHA_blur_sigma5,7dkmP3gSqHA,blur_sigma5,spatial_quality,science experiment,test,37,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,37,7dkmP3gSqHA,1.050000,1.000000,1,same_source,0,0,0
+7dkmP3gSqHA_h264_crf45,7dkmP3gSqHA,h264_crf45,encoding,science experiment,test,37,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,37,7dkmP3gSqHA,1.050000,1.000000,1,same_source,0,0,0
+7dkmP3gSqHA_watermark_pip,7dkmP3gSqHA,watermark_pip,overlay,science experiment,test,37,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,37,7dkmP3gSqHA,1.050000,1.000000,1,same_source,0,0,0
+YPXriXVLsWA_bright_p30,YPXriXVLsWA,bright_p30,photometric,nature documentary,test,127,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,127,YPXriXVLsWA,1.050000,1.000000,1,same_source,0,0,0
+YPXriXVLsWA_contrast_150,YPXriXVLsWA,contrast_150,photometric,nature documentary,test,127,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,127,YPXriXVLsWA,1.050000,1.000000,1,same_source,0,0,0
+YPXriXVLsWA_watermark_pip,YPXriXVLsWA,watermark_pip,overlay,nature documentary,test,127,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,127,YPXriXVLsWA,1.050000,1.000000,1,same_source,0,0,0
+RbY3AlaEUGI_watermark_pip,RbY3AlaEUGI,watermark_pip,overlay,nature documentary,test,105,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,105,RbY3AlaEUGI,1.050000,1.000000,1,same_source,0,0,0
+Dd_HNceT7Ks_saturation_50,Dd_HNceT7Ks,saturation_50,photometric,nature documentary,test,63,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,63,Dd_HNceT7Ks,1.050000,1.000000,1,same_source,0,2,0
+Dd_HNceT7Ks_bright_p30,Dd_HNceT7Ks,bright_p30,photometric,nature documentary,test,63,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,63,Dd_HNceT7Ks,1.050000,1.000000,1,same_source,0,0,0
+Dd_HNceT7Ks_h264_crf45,Dd_HNceT7Ks,h264_crf45,encoding,nature documentary,test,63,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,63,Dd_HNceT7Ks,1.050000,1.000000,1,same_source,0,2,0
+KgB3atAavuM_saturation_50,KgB3atAavuM,saturation_50,photometric,nature documentary,test,86,2,1,1.0,1,0.500000,0.800000,0.840000,1,same_source,86,KgB3atAavuM,0.840000,0.800000,1,same_source,0,0,0
+KgB3atAavuM_bright_p30,KgB3atAavuM,bright_p30,photometric,nature documentary,test,86,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,86,KgB3atAavuM,1.050000,1.000000,1,same_source,0,0,0
+KgB3atAavuM_contrast_150,KgB3atAavuM,contrast_150,photometric,nature documentary,test,86,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,86,KgB3atAavuM,1.050000,1.000000,1,same_source,0,0,0
+zLq4CeDo8oI_rotate_5,zLq4CeDo8oI,rotate_5,spatial_geometry,nature documentary,test,215,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,215,zLq4CeDo8oI,1.050000,1.000000,1,same_source,0,0,0
+zLq4CeDo8oI_saturation_50,zLq4CeDo8oI,saturation_50,photometric,nature documentary,test,215,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,215,zLq4CeDo8oI,1.050000,1.000000,1,same_source,0,0,0
+zLq4CeDo8oI_h264_crf45,zLq4CeDo8oI,h264_crf45,encoding,nature documentary,test,215,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,215,zLq4CeDo8oI,1.050000,1.000000,1,same_source,0,0,0
+h5wx1te_MLI_contrast_150,h5wx1te_MLI,contrast_150,photometric,nature documentary,test,160,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,160,h5wx1te_MLI,1.050000,1.000000,1,same_source,0,3,0
+h5wx1te_MLI_bright_p30,h5wx1te_MLI,bright_p30,photometric,nature documentary,test,160,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,160,h5wx1te_MLI,1.050000,1.000000,1,same_source,0,4,1
+h5wx1te_MLI_watermark_pip,h5wx1te_MLI,watermark_pip,overlay,nature documentary,test,160,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,160,h5wx1te_MLI,1.050000,1.000000,1,same_source,0,3,1
+Y0qY-aO-r_k_bright_p30,Y0qY-aO-r_k,bright_p30,photometric,nature documentary,test,124,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,124,Y0qY-aO-r_k,1.050000,1.000000,1,same_source,0,0,0
+Y0qY-aO-r_k_contrast_150,Y0qY-aO-r_k,contrast_150,photometric,nature documentary,test,124,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,124,Y0qY-aO-r_k,1.050000,1.000000,1,same_source,0,0,0
+Y0qY-aO-r_k_saturation_50,Y0qY-aO-r_k,saturation_50,photometric,nature documentary,test,124,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,124,Y0qY-aO-r_k,1.050000,1.000000,1,same_source,0,0,0
+K_Ndk6gPy0M_blur_sigma5,K_Ndk6gPy0M,blur_sigma5,spatial_quality,nature documentary,test,85,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,85,K_Ndk6gPy0M,1.050000,1.000000,1,same_source,0,2,1
+K_Ndk6gPy0M_rotate_5,K_Ndk6gPy0M,rotate_5,spatial_geometry,nature documentary,test,85,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,85,K_Ndk6gPy0M,1.050000,1.000000,1,same_source,0,0,1
+K_Ndk6gPy0M_saturation_50,K_Ndk6gPy0M,saturation_50,photometric,nature documentary,test,85,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,85,K_Ndk6gPy0M,1.050000,1.000000,1,same_source,0,0,0
+XJhG1aC5dWs_contrast_150,XJhG1aC5dWs,contrast_150,photometric,gaming,test,121,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,121,XJhG1aC5dWs,1.050000,1.000000,1,same_source,0,1,1
+XJhG1aC5dWs_bright_p30,XJhG1aC5dWs,bright_p30,photometric,gaming,test,121,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,121,XJhG1aC5dWs,1.050000,1.000000,1,same_source,0,2,1
+XJhG1aC5dWs_saturation_50,XJhG1aC5dWs,saturation_50,photometric,gaming,test,121,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,121,XJhG1aC5dWs,1.050000,1.000000,1,same_source,0,4,3
+2HCY0u_csI4_rotate_5,2HCY0u_csI4,rotate_5,spatial_geometry,gaming,test,10,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,10,2HCY0u_csI4,1.050000,1.000000,1,same_source,0,0,0
+ilFaxg5q_1A_bright_p30,ilFaxg5q_1A,bright_p30,photometric,gaming,test,166,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,166,ilFaxg5q_1A,1.050000,1.000000,1,same_source,0,0,0
+ilFaxg5q_1A_h264_crf45,ilFaxg5q_1A,h264_crf45,encoding,gaming,test,166,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,166,ilFaxg5q_1A,1.050000,1.000000,1,same_source,0,0,0
+SdgSnTDAnUA_blur_sigma5,SdgSnTDAnUA,blur_sigma5,spatial_quality,gaming,test,108,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,108,SdgSnTDAnUA,1.050000,1.000000,1,same_source,0,0,0
+SdgSnTDAnUA_h264_crf45,SdgSnTDAnUA,h264_crf45,encoding,gaming,test,108,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,108,SdgSnTDAnUA,1.050000,1.000000,1,same_source,0,0,0
+SdgSnTDAnUA_bright_p30,SdgSnTDAnUA,bright_p30,photometric,gaming,test,108,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,108,SdgSnTDAnUA,1.050000,1.000000,1,same_source,0,0,0
+c2ukL_zjFCk_saturation_50,c2ukL_zjFCk,saturation_50,photometric,gaming,test,143,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,143,c2ukL_zjFCk,1.050000,1.000000,1,same_source,0,2,8
+c2ukL_zjFCk_bright_p30,c2ukL_zjFCk,bright_p30,photometric,gaming,test,143,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,143,c2ukL_zjFCk,1.050000,1.000000,1,same_source,0,2,0
+c2ukL_zjFCk_contrast_150,c2ukL_zjFCk,contrast_150,photometric,gaming,test,143,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,143,c2ukL_zjFCk,1.050000,1.000000,1,same_source,0,0,0
+bBHUA5uRooI_rotate_5,bBHUA5uRooI,rotate_5,spatial_geometry,gaming,test,141,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,141,bBHUA5uRooI,1.050000,1.000000,1,same_source,0,0,0
+bBHUA5uRooI_h264_crf45,bBHUA5uRooI,h264_crf45,encoding,gaming,test,141,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,141,bBHUA5uRooI,1.050000,1.000000,1,same_source,0,0,0
+bBHUA5uRooI_contrast_150,bBHUA5uRooI,contrast_150,photometric,gaming,test,141,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,141,bBHUA5uRooI,1.050000,1.000000,1,same_source,0,0,0
+_0uDlkzYzKc_contrast_150,_0uDlkzYzKc,contrast_150,photometric,gaming,test,133,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,133,_0uDlkzYzKc,1.050000,1.000000,1,same_source,0,0,0
+_0uDlkzYzKc_blur_sigma5,_0uDlkzYzKc,blur_sigma5,spatial_quality,gaming,test,133,2,1,1.0,1,0.500000,0.800000,0.840000,1,same_source,133,_0uDlkzYzKc,0.840000,0.800000,1,same_source,0,0,1
+_0uDlkzYzKc_h264_crf45,_0uDlkzYzKc,h264_crf45,encoding,gaming,test,133,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,133,_0uDlkzYzKc,1.050000,1.000000,1,same_source,0,0,0
+Yld2TNWjGvY_blur_sigma5,Yld2TNWjGvY,blur_sigma5,spatial_quality,gaming,test,128,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,128,Yld2TNWjGvY,1.050000,1.000000,1,same_source,0,0,1
+Yld2TNWjGvY_h264_crf45,Yld2TNWjGvY,h264_crf45,encoding,gaming,test,128,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,128,Yld2TNWjGvY,1.050000,1.000000,1,same_source,0,2,4
+Yld2TNWjGvY_bright_p30,Yld2TNWjGvY,bright_p30,photometric,gaming,test,128,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,128,Yld2TNWjGvY,1.050000,1.000000,1,same_source,0,0,0
+QzN1QcAcb2E_rotate_5,QzN1QcAcb2E,rotate_5,spatial_geometry,gaming,test,100,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,100,QzN1QcAcb2E,1.050000,1.000000,1,same_source,0,1,0
+QzN1QcAcb2E_watermark_pip,QzN1QcAcb2E,watermark_pip,overlay,gaming,test,100,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,100,QzN1QcAcb2E,1.050000,1.000000,1,same_source,0,0,0
+QzN1QcAcb2E_bright_p30,QzN1QcAcb2E,bright_p30,photometric,gaming,test,100,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,100,QzN1QcAcb2E,1.050000,1.000000,1,same_source,0,0,0
+8DggeG2pMU4_contrast_150,8DggeG2pMU4,contrast_150,photometric,gaming,test,43,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,43,8DggeG2pMU4,1.050000,1.000000,1,same_source,0,0,0
+8DggeG2pMU4_watermark_pip,8DggeG2pMU4,watermark_pip,overlay,gaming,test,43,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,43,8DggeG2pMU4,1.050000,1.000000,1,same_source,0,0,0
+8DggeG2pMU4_saturation_50,8DggeG2pMU4,saturation_50,photometric,gaming,test,43,5,1,1.0,1,1.000000,0.969040,1.017492,1,same_source,43,8DggeG2pMU4,1.017492,0.969040,1,same_source,0,2,2
+9jRcRJYmp1k_contrast_150,9jRcRJYmp1k,contrast_150,photometric,gaming,test,47,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,47,9jRcRJYmp1k,1.050000,1.000000,1,same_source,0,0,0
+9jRcRJYmp1k_h264_crf45,9jRcRJYmp1k,h264_crf45,encoding,gaming,test,47,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,47,9jRcRJYmp1k,1.050000,1.000000,1,same_source,0,0,0
+9jRcRJYmp1k_bright_p30,9jRcRJYmp1k,bright_p30,photometric,gaming,test,47,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,47,9jRcRJYmp1k,1.050000,1.000000,1,same_source,0,0,0
+BfbLpviMMRE_saturation_50,BfbLpviMMRE,saturation_50,photometric,cooking recipe,test,56,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,56,BfbLpviMMRE,1.050000,1.000000,1,same_source,0,2,8
+BfbLpviMMRE_watermark_pip,BfbLpviMMRE,watermark_pip,overlay,cooking recipe,test,56,14,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,56,BfbLpviMMRE,1.050000,1.000000,1,same_source,0,0,13
+BfbLpviMMRE_bright_p30,BfbLpviMMRE,bright_p30,photometric,cooking recipe,test,56,13,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,56,BfbLpviMMRE,1.050000,1.000000,1,same_source,0,2,11
+GQvQAqIHRwU_h264_crf45,GQvQAqIHRwU,h264_crf45,encoding,cooking recipe,test,70,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,70,GQvQAqIHRwU,1.050000,1.000000,1,same_source,0,1,7
+GQvQAqIHRwU_saturation_50,GQvQAqIHRwU,saturation_50,photometric,cooking recipe,test,70,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,70,GQvQAqIHRwU,1.050000,1.000000,1,same_source,0,2,6
+GQvQAqIHRwU_blur_sigma5,GQvQAqIHRwU,blur_sigma5,spatial_quality,cooking recipe,test,70,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,70,GQvQAqIHRwU,1.050000,1.000000,1,same_source,0,2,6
+YOOW7fwiKi0_saturation_50,YOOW7fwiKi0,saturation_50,photometric,cooking recipe,test,126,16,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,126,YOOW7fwiKi0,1.050000,1.000000,1,same_source,0,9,6
+YOOW7fwiKi0_bright_p30,YOOW7fwiKi0,bright_p30,photometric,cooking recipe,test,126,13,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,126,YOOW7fwiKi0,1.050000,1.000000,1,same_source,0,1,10
+YOOW7fwiKi0_h264_crf45,YOOW7fwiKi0,h264_crf45,encoding,cooking recipe,test,126,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,126,YOOW7fwiKi0,1.050000,1.000000,1,same_source,0,2,9
+8367_C74Wws_rotate_5,8367_C74Wws,rotate_5,spatial_geometry,cooking recipe,test,42,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,42,8367_C74Wws,1.050000,1.000000,1,same_source,0,3,0
+8367_C74Wws_bright_p30,8367_C74Wws,bright_p30,photometric,cooking recipe,test,42,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,42,8367_C74Wws,1.050000,1.000000,1,same_source,0,3,1
+8367_C74Wws_watermark_pip,8367_C74Wws,watermark_pip,overlay,cooking recipe,test,42,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,42,8367_C74Wws,1.050000,1.000000,1,same_source,0,0,1
+tnk6tS5CHTI_blur_sigma5,tnk6tS5CHTI,blur_sigma5,spatial_quality,cooking recipe,test,200,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,200,tnk6tS5CHTI,1.050000,1.000000,1,same_source,0,1,0
+tnk6tS5CHTI_contrast_150,tnk6tS5CHTI,contrast_150,photometric,cooking recipe,test,200,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,200,tnk6tS5CHTI,1.050000,1.000000,1,same_source,0,0,1
+tnk6tS5CHTI_watermark_pip,tnk6tS5CHTI,watermark_pip,overlay,cooking recipe,test,200,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,200,tnk6tS5CHTI,1.050000,1.000000,1,same_source,0,1,6
+C2xGnLZxZKQ_saturation_50,C2xGnLZxZKQ,saturation_50,photometric,cooking recipe,test,57,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,57,C2xGnLZxZKQ,1.050000,1.000000,1,same_source,0,1,3
+C2xGnLZxZKQ_bright_p30,C2xGnLZxZKQ,bright_p30,photometric,cooking recipe,test,57,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,57,C2xGnLZxZKQ,1.050000,1.000000,1,same_source,0,0,3
+C2xGnLZxZKQ_rotate_5,C2xGnLZxZKQ,rotate_5,spatial_geometry,cooking recipe,test,57,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,57,C2xGnLZxZKQ,1.050000,1.000000,1,same_source,0,1,2
+gcXcB_Sl4uw_contrast_150,gcXcB_Sl4uw,contrast_150,photometric,cooking recipe,test,157,13,9,0.1111111111111111,0,0.355056,0.355056,0.372809,1,same_source,126,YOOW7fwiKi0,1.000000,1.000000,0,same_source,1,1,8
+gcXcB_Sl4uw_watermark_pip,gcXcB_Sl4uw,watermark_pip,overlay,cooking recipe,test,157,11,1,1.0,1,0.938674,0.938674,0.985608,1,same_source,157,gcXcB_Sl4uw,0.985608,0.938674,1,same_source,0,3,6
+gcXcB_Sl4uw_blur_sigma5,gcXcB_Sl4uw,blur_sigma5,spatial_quality,cooking recipe,test,157,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,157,gcXcB_Sl4uw,1.050000,1.000000,1,same_source,0,6,6
+5oI-qMCZ5dM_blur_sigma5,5oI-qMCZ5dM,blur_sigma5,spatial_quality,cooking recipe,test,28,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,28,5oI-qMCZ5dM,1.050000,1.000000,1,same_source,0,5,1
+5oI-qMCZ5dM_saturation_50,5oI-qMCZ5dM,saturation_50,photometric,cooking recipe,test,28,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,28,5oI-qMCZ5dM,1.050000,1.000000,1,same_source,0,5,1
+5oI-qMCZ5dM_watermark_pip,5oI-qMCZ5dM,watermark_pip,overlay,cooking recipe,test,28,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,28,5oI-qMCZ5dM,1.050000,1.000000,1,same_source,0,4,1
+c6WcA_UGHcQ_blur_sigma5,c6WcA_UGHcQ,blur_sigma5,spatial_quality,cooking recipe,test,145,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,145,c6WcA_UGHcQ,1.050000,1.000000,1,same_source,0,3,7
+c6WcA_UGHcQ_rotate_5,c6WcA_UGHcQ,rotate_5,spatial_geometry,cooking recipe,test,145,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,145,c6WcA_UGHcQ,1.050000,1.000000,1,same_source,0,0,8
+c6WcA_UGHcQ_watermark_pip,c6WcA_UGHcQ,watermark_pip,overlay,cooking recipe,test,145,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,145,c6WcA_UGHcQ,1.050000,1.000000,1,same_source,0,1,8
+5Nmi6BAVDN0_rotate_5,5Nmi6BAVDN0,rotate_5,spatial_geometry,cooking recipe,test,26,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,26,5Nmi6BAVDN0,1.050000,1.000000,1,same_source,0,1,1
+5Nmi6BAVDN0_bright_p30,5Nmi6BAVDN0,bright_p30,photometric,cooking recipe,test,26,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,26,5Nmi6BAVDN0,1.050000,1.000000,1,same_source,0,0,0
+5Nmi6BAVDN0_h264_crf45,5Nmi6BAVDN0,h264_crf45,encoding,cooking recipe,test,26,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,26,5Nmi6BAVDN0,1.050000,1.000000,1,same_source,0,1,2
+xdBYydajeGo_saturation_50,xdBYydajeGo,saturation_50,photometric,cooking recipe,test,212,13,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,212,xdBYydajeGo,1.050000,1.000000,1,same_source,0,0,9
+xdBYydajeGo_contrast_150,xdBYydajeGo,contrast_150,photometric,cooking recipe,test,212,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,212,xdBYydajeGo,1.050000,1.000000,1,same_source,0,0,6
+xdBYydajeGo_watermark_pip,xdBYydajeGo,watermark_pip,overlay,cooking recipe,test,212,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,212,xdBYydajeGo,1.050000,1.000000,1,same_source,0,1,0
+1pislWvNtEk_bright_p30,1pislWvNtEk,bright_p30,photometric,cooking recipe,test,8,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,8,1pislWvNtEk,1.050000,1.000000,1,same_source,0,2,4
+1pislWvNtEk_contrast_150,1pislWvNtEk,contrast_150,photometric,cooking recipe,test,8,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,8,1pislWvNtEk,1.050000,1.000000,1,same_source,0,2,4
+1pislWvNtEk_blur_sigma5,1pislWvNtEk,blur_sigma5,spatial_quality,cooking recipe,test,8,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,8,1pislWvNtEk,1.050000,1.000000,1,same_source,0,2,4
+7_HstcdeaTk_watermark_pip,7_HstcdeaTk,watermark_pip,overlay,history facts,test,36,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,36,7_HstcdeaTk,1.050000,1.000000,1,same_source,0,1,0
+7_HstcdeaTk_bright_p30,7_HstcdeaTk,bright_p30,photometric,history facts,test,36,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,36,7_HstcdeaTk,1.050000,1.000000,1,same_source,0,2,0
+7_HstcdeaTk_rotate_5,7_HstcdeaTk,rotate_5,spatial_geometry,history facts,test,36,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,36,7_HstcdeaTk,1.050000,1.000000,1,same_source,0,0,1
+T9QQ39beE60_saturation_50,T9QQ39beE60,saturation_50,photometric,history facts,test,111,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,111,T9QQ39beE60,1.050000,1.000000,1,same_source,0,0,0
+T9QQ39beE60_watermark_pip,T9QQ39beE60,watermark_pip,overlay,history facts,test,111,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,111,T9QQ39beE60,1.050000,1.000000,1,same_source,0,0,0
+T9QQ39beE60_bright_p30,T9QQ39beE60,bright_p30,photometric,history facts,test,111,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,111,T9QQ39beE60,1.050000,1.000000,1,same_source,0,0,0
+VSJzviqMO7k_contrast_150,VSJzviqMO7k,contrast_150,photometric,history facts,test,116,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,116,VSJzviqMO7k,1.050000,1.000000,1,same_source,0,0,0
+VSJzviqMO7k_saturation_50,VSJzviqMO7k,saturation_50,photometric,history facts,test,116,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,116,VSJzviqMO7k,1.050000,1.000000,1,same_source,0,0,0
+VSJzviqMO7k_h264_crf45,VSJzviqMO7k,h264_crf45,encoding,history facts,test,116,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,116,VSJzviqMO7k,1.050000,1.000000,1,same_source,0,0,0
+fky3d1Q-KeI_blur_sigma5,fky3d1Q-KeI,blur_sigma5,spatial_quality,history facts,test,155,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,155,fky3d1Q-KeI,1.050000,1.000000,1,same_source,0,1,0
+fky3d1Q-KeI_bright_p30,fky3d1Q-KeI,bright_p30,photometric,history facts,test,155,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,155,fky3d1Q-KeI,1.050000,1.000000,1,same_source,0,1,0
+fky3d1Q-KeI_rotate_5,fky3d1Q-KeI,rotate_5,spatial_geometry,history facts,test,155,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,155,fky3d1Q-KeI,1.050000,1.000000,1,same_source,0,0,0
+chOZYtmloI4_watermark_pip,chOZYtmloI4,watermark_pip,overlay,history facts,test,146,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,146,chOZYtmloI4,1.050000,1.000000,1,same_source,0,2,0
+chOZYtmloI4_saturation_50,chOZYtmloI4,saturation_50,photometric,history facts,test,146,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,146,chOZYtmloI4,1.050000,1.000000,1,same_source,0,0,0
+chOZYtmloI4_rotate_5,chOZYtmloI4,rotate_5,spatial_geometry,history facts,test,146,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,146,chOZYtmloI4,1.050000,1.000000,1,same_source,0,0,0
+xcixR0tKGu0_h264_crf45,xcixR0tKGu0,h264_crf45,encoding,history facts,test,211,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,211,xcixR0tKGu0,1.050000,1.000000,1,same_source,0,0,0
+xcixR0tKGu0_blur_sigma5,xcixR0tKGu0,blur_sigma5,spatial_quality,history facts,test,211,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,211,xcixR0tKGu0,1.050000,1.000000,1,same_source,0,0,0
+xcixR0tKGu0_rotate_5,xcixR0tKGu0,rotate_5,spatial_geometry,history facts,test,211,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,211,xcixR0tKGu0,1.050000,1.000000,1,same_source,0,0,0
+s_gjeDXVJ6s_contrast_150,s_gjeDXVJ6s,contrast_150,photometric,history facts,test,195,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,195,s_gjeDXVJ6s,1.050000,1.000000,1,same_source,0,0,0
+s_gjeDXVJ6s_blur_sigma5,s_gjeDXVJ6s,blur_sigma5,spatial_quality,history facts,test,195,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,195,s_gjeDXVJ6s,1.050000,1.000000,1,same_source,0,0,0
+s_gjeDXVJ6s_h264_crf45,s_gjeDXVJ6s,h264_crf45,encoding,history facts,test,195,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,195,s_gjeDXVJ6s,1.050000,1.000000,1,same_source,0,0,0
+gfSha_pmIcU_rotate_5,gfSha_pmIcU,rotate_5,spatial_geometry,history facts,test,158,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,158,gfSha_pmIcU,1.050000,1.000000,1,same_source,0,0,0
+gfSha_pmIcU_h264_crf45,gfSha_pmIcU,h264_crf45,encoding,history facts,test,158,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,158,gfSha_pmIcU,1.050000,1.000000,1,same_source,0,0,0
+gfSha_pmIcU_contrast_150,gfSha_pmIcU,contrast_150,photometric,history facts,test,158,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,158,gfSha_pmIcU,1.050000,1.000000,1,same_source,0,0,0
+TIztrPNcXVU_bright_p30,TIztrPNcXVU,bright_p30,photometric,history facts,test,112,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,112,TIztrPNcXVU,1.050000,1.000000,1,same_source,0,0,0
+TIztrPNcXVU_blur_sigma5,TIztrPNcXVU,blur_sigma5,spatial_quality,history facts,test,112,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,112,TIztrPNcXVU,1.050000,1.000000,1,same_source,0,0,0
+TIztrPNcXVU_watermark_pip,TIztrPNcXVU,watermark_pip,overlay,history facts,test,112,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,112,TIztrPNcXVU,1.050000,1.000000,1,same_source,0,0,0
+hD-qoiF6msM_watermark_pip,hD-qoiF6msM,watermark_pip,overlay,history facts,test,162,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,162,hD-qoiF6msM,1.050000,1.000000,1,same_source,0,0,0
+hD-qoiF6msM_rotate_5,hD-qoiF6msM,rotate_5,spatial_geometry,history facts,test,162,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,162,hD-qoiF6msM,1.050000,1.000000,1,same_source,0,0,0
+hD-qoiF6msM_saturation_50,hD-qoiF6msM,saturation_50,photometric,history facts,test,162,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,162,hD-qoiF6msM,1.050000,1.000000,1,same_source,0,0,0
+n0qaTHv1nMQ_rotate_5,n0qaTHv1nMQ,rotate_5,spatial_geometry,history facts,test,181,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,181,n0qaTHv1nMQ,1.050000,1.000000,1,same_source,0,0,0
+n0qaTHv1nMQ_contrast_150,n0qaTHv1nMQ,contrast_150,photometric,history facts,test,181,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,181,n0qaTHv1nMQ,1.050000,1.000000,1,same_source,0,0,0
+n0qaTHv1nMQ_watermark_pip,n0qaTHv1nMQ,watermark_pip,overlay,history facts,test,181,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,181,n0qaTHv1nMQ,1.050000,1.000000,1,same_source,0,0,0
+_G0sZh8n-Ns_contrast_150,_G0sZh8n-Ns,contrast_150,photometric,travel vlog,test,134,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,134,_G0sZh8n-Ns,1.050000,1.000000,1,same_source,0,0,0
+_G0sZh8n-Ns_bright_p30,_G0sZh8n-Ns,bright_p30,photometric,travel vlog,test,134,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,134,_G0sZh8n-Ns,1.050000,1.000000,1,same_source,0,0,0
+_G0sZh8n-Ns_h264_crf45,_G0sZh8n-Ns,h264_crf45,encoding,travel vlog,test,134,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,134,_G0sZh8n-Ns,1.050000,1.000000,1,same_source,0,0,0
+b362V-Hhr7Q_rotate_5,b362V-Hhr7Q,rotate_5,spatial_geometry,travel vlog,test,140,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,140,b362V-Hhr7Q,1.050000,1.000000,1,same_source,0,0,0
+b362V-Hhr7Q_saturation_50,b362V-Hhr7Q,saturation_50,photometric,travel vlog,test,140,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,140,b362V-Hhr7Q,1.050000,1.000000,1,same_source,0,0,0
+b362V-Hhr7Q_watermark_pip,b362V-Hhr7Q,watermark_pip,overlay,travel vlog,test,140,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,140,b362V-Hhr7Q,1.050000,1.000000,1,same_source,0,0,0
+K5KREigN1mU_watermark_pip,K5KREigN1mU,watermark_pip,overlay,travel vlog,test,83,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,83,K5KREigN1mU,1.050000,1.000000,1,same_source,0,0,0
+K5KREigN1mU_blur_sigma5,K5KREigN1mU,blur_sigma5,spatial_quality,travel vlog,test,83,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,83,K5KREigN1mU,1.050000,1.000000,1,same_source,0,0,0
+K5KREigN1mU_bright_p30,K5KREigN1mU,bright_p30,photometric,travel vlog,test,83,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,83,K5KREigN1mU,1.050000,1.000000,1,same_source,0,0,0
+fSzVVTLqLjU_watermark_pip,fSzVVTLqLjU,watermark_pip,overlay,travel vlog,test,153,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,153,fSzVVTLqLjU,1.050000,1.000000,1,same_source,0,1,0
+fSzVVTLqLjU_saturation_50,fSzVVTLqLjU,saturation_50,photometric,travel vlog,test,153,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,153,fSzVVTLqLjU,1.050000,1.000000,1,same_source,0,0,0
+fSzVVTLqLjU_contrast_150,fSzVVTLqLjU,contrast_150,photometric,travel vlog,test,153,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,153,fSzVVTLqLjU,1.050000,1.000000,1,same_source,0,0,0
+g02Xk_DKHuQ_saturation_50,g02Xk_DKHuQ,saturation_50,photometric,travel vlog,test,156,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,156,g02Xk_DKHuQ,1.050000,1.000000,1,same_source,0,0,0
+g02Xk_DKHuQ_rotate_5,g02Xk_DKHuQ,rotate_5,spatial_geometry,travel vlog,test,156,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,156,g02Xk_DKHuQ,1.050000,1.000000,1,same_source,0,0,0
+g02Xk_DKHuQ_bright_p30,g02Xk_DKHuQ,bright_p30,photometric,travel vlog,test,156,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,156,g02Xk_DKHuQ,1.050000,1.000000,1,same_source,0,0,0
+u8szMytNRG4_watermark_pip,u8szMytNRG4,watermark_pip,overlay,travel vlog,test,202,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,202,u8szMytNRG4,1.050000,1.000000,1,same_source,0,2,0
+u8szMytNRG4_bright_p30,u8szMytNRG4,bright_p30,photometric,travel vlog,test,202,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,202,u8szMytNRG4,1.050000,1.000000,1,same_source,0,4,1
+u8szMytNRG4_rotate_5,u8szMytNRG4,rotate_5,spatial_geometry,travel vlog,test,202,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,202,u8szMytNRG4,1.050000,1.000000,1,same_source,0,1,0
+uYHKbyiKYRk_h264_crf45,uYHKbyiKYRk,h264_crf45,encoding,travel vlog,test,203,5,2,0.5,0,1.000000,0.400000,0.420000,1,same_source,48,9o13uFvFPYk,0.577869,0.577869,0,same_source,1,0,3
+uYHKbyiKYRk_watermark_pip,uYHKbyiKYRk,watermark_pip,overlay,travel vlog,test,203,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,203,uYHKbyiKYRk,1.050000,1.000000,1,same_source,0,3,5
+uYHKbyiKYRk_bright_p30,uYHKbyiKYRk,bright_p30,photometric,travel vlog,test,203,5,2,0.5,0,1.000000,0.400000,0.420000,1,same_source,48,9o13uFvFPYk,0.600000,0.600000,0,same_source,1,0,2
+2aYek-IqKWQ_saturation_50,2aYek-IqKWQ,saturation_50,photometric,travel vlog,test,13,14,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,13,2aYek-IqKWQ,1.050000,1.000000,1,same_source,0,1,12
+2aYek-IqKWQ_rotate_5,2aYek-IqKWQ,rotate_5,spatial_geometry,travel vlog,test,13,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,13,2aYek-IqKWQ,1.050000,1.000000,1,same_source,0,2,0
+2aYek-IqKWQ_contrast_150,2aYek-IqKWQ,contrast_150,photometric,travel vlog,test,13,7,1,1.0,1,1.000000,0.407354,0.427722,1,same_source,13,2aYek-IqKWQ,0.427722,0.407354,1,same_source,0,2,4
+9o13uFvFPYk_saturation_50,9o13uFvFPYk,saturation_50,photometric,travel vlog,test,48,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,48,9o13uFvFPYk,1.050000,1.000000,1,same_source,0,0,0
+9o13uFvFPYk_rotate_5,9o13uFvFPYk,rotate_5,spatial_geometry,travel vlog,test,48,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,48,9o13uFvFPYk,1.050000,1.000000,1,same_source,0,1,0
+9o13uFvFPYk_watermark_pip,9o13uFvFPYk,watermark_pip,overlay,travel vlog,test,48,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,48,9o13uFvFPYk,1.050000,1.000000,1,same_source,0,3,1
+_Uda1bvNoYI_rotate_5,_Uda1bvNoYI,rotate_5,spatial_geometry,travel vlog,test,136,3,1,1.0,1,1.000000,0.400000,0.420000,1,same_source,136,_Uda1bvNoYI,0.420000,0.400000,1,same_source,0,0,2
+_Uda1bvNoYI_saturation_50,_Uda1bvNoYI,saturation_50,photometric,travel vlog,test,136,4,1,1.0,1,1.000000,0.400000,0.420000,1,same_source,136,_Uda1bvNoYI,0.420000,0.400000,1,same_source,0,1,2
+_Uda1bvNoYI_watermark_pip,_Uda1bvNoYI,watermark_pip,overlay,travel vlog,test,136,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,136,_Uda1bvNoYI,1.050000,1.000000,1,same_source,0,4,1
+zYTIGxbp54U_rotate_5,zYTIGxbp54U,rotate_5,spatial_geometry,travel vlog,test,216,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,216,zYTIGxbp54U,1.050000,1.000000,1,same_source,0,0,1
+zYTIGxbp54U_blur_sigma5,zYTIGxbp54U,blur_sigma5,spatial_quality,travel vlog,test,216,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,216,zYTIGxbp54U,1.050000,1.000000,1,same_source,0,0,0
+zYTIGxbp54U_saturation_50,zYTIGxbp54U,saturation_50,photometric,travel vlog,test,216,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,216,zYTIGxbp54U,1.050000,1.000000,1,same_source,0,1,0
+CYKXQfJcRPI_bright_p30,CYKXQfJcRPI,bright_p30,photometric,travel vlog,test,59,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,59,CYKXQfJcRPI,1.050000,1.000000,1,same_source,0,0,0
+CYKXQfJcRPI_blur_sigma5,CYKXQfJcRPI,blur_sigma5,spatial_quality,travel vlog,test,59,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,59,CYKXQfJcRPI,1.050000,1.000000,1,same_source,0,0,0
+CYKXQfJcRPI_watermark_pip,CYKXQfJcRPI,watermark_pip,overlay,travel vlog,test,59,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,59,CYKXQfJcRPI,1.050000,1.000000,1,same_source,0,0,0
+RnDDQ9CY-1I_watermark_pip,RnDDQ9CY-1I,watermark_pip,overlay,music live,test,106,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,106,RnDDQ9CY-1I,1.050000,1.000000,1,same_source,0,0,0
+RnDDQ9CY-1I_rotate_5,RnDDQ9CY-1I,rotate_5,spatial_geometry,music live,test,106,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,106,RnDDQ9CY-1I,1.050000,1.000000,1,same_source,0,1,1
+5My4eQCH_1M_saturation_50,5My4eQCH_1M,saturation_50,photometric,music live,test,24,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,24,5My4eQCH_1M,1.050000,1.000000,1,same_source,0,0,0
+5My4eQCH_1M_rotate_5,5My4eQCH_1M,rotate_5,spatial_geometry,music live,test,24,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,24,5My4eQCH_1M,1.050000,1.000000,1,same_source,0,0,0
+5My4eQCH_1M_watermark_pip,5My4eQCH_1M,watermark_pip,overlay,music live,test,24,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,24,5My4eQCH_1M,1.050000,1.000000,1,same_source,0,0,0
+3aaDTSAYxg4_bright_p30,3aaDTSAYxg4,bright_p30,photometric,music live,test,17,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,17,3aaDTSAYxg4,1.050000,1.000000,1,same_source,0,0,0
+3aaDTSAYxg4_watermark_pip,3aaDTSAYxg4,watermark_pip,overlay,music live,test,17,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,17,3aaDTSAYxg4,1.050000,1.000000,1,same_source,0,3,4
+3aaDTSAYxg4_contrast_150,3aaDTSAYxg4,contrast_150,photometric,music live,test,17,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,17,3aaDTSAYxg4,1.050000,1.000000,1,same_source,0,2,1
+l5mkiynX-j0_contrast_150,l5mkiynX-j0,contrast_150,photometric,music live,test,174,14,8,0.125,0,0.353004,0.562835,0.590976,1,same_source,5,1IoRFM92YQ8,0.954409,0.954409,0,same_source,1,2,6
+l5mkiynX-j0_watermark_pip,l5mkiynX-j0,watermark_pip,overlay,music live,test,174,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,174,l5mkiynX-j0,1.050000,1.000000,1,same_source,0,1,6
+l5mkiynX-j0_saturation_50,l5mkiynX-j0,saturation_50,photometric,music live,test,174,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,174,l5mkiynX-j0,1.050000,1.000000,1,same_source,0,2,7
+NgPckIb7Q6M_saturation_50,NgPckIb7Q6M,saturation_50,photometric,music live,test,91,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,91,NgPckIb7Q6M,1.050000,1.000000,1,same_source,0,2,0
+NgPckIb7Q6M_blur_sigma5,NgPckIb7Q6M,blur_sigma5,spatial_quality,music live,test,91,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,91,NgPckIb7Q6M,1.050000,1.000000,1,same_source,0,1,4
+NgPckIb7Q6M_watermark_pip,NgPckIb7Q6M,watermark_pip,overlay,music live,test,91,6,1,1.0,1,0.986112,0.994445,1.044167,1,same_source,91,NgPckIb7Q6M,1.044167,0.994445,1,same_source,0,1,3
+ut_x4g8mhk8_watermark_pip,ut_x4g8mhk8,watermark_pip,overlay,music live,test,204,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,204,ut_x4g8mhk8,1.050000,1.000000,1,same_source,0,1,6
+Hq8gvBzHuwo_bright_p30,Hq8gvBzHuwo,bright_p30,photometric,music live,test,74,9,4,0.25,0,1.000000,0.400000,0.420000,1,same_source,5,1IoRFM92YQ8,0.542775,0.542775,0,same_source,0,1,5
+Hq8gvBzHuwo_blur_sigma5,Hq8gvBzHuwo,blur_sigma5,spatial_quality,music live,test,74,12,6,0.16666666666666666,0,0.979583,0.391833,0.411425,1,same_source,5,1IoRFM92YQ8,0.560659,0.560659,0,same_source,0,0,8
+Hq8gvBzHuwo_contrast_150,Hq8gvBzHuwo,contrast_150,photometric,music live,test,74,10,8,0.125,0,0.863462,0.345385,0.362654,1,same_source,5,1IoRFM92YQ8,0.593369,0.593369,0,same_source,0,1,6
+ffcitRgiNDs_blur_sigma5,ffcitRgiNDs,blur_sigma5,spatial_quality,music live,test,154,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,154,ffcitRgiNDs,1.050000,1.000000,1,same_source,0,1,9
+ffcitRgiNDs_rotate_5,ffcitRgiNDs,rotate_5,spatial_geometry,music live,test,154,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,154,ffcitRgiNDs,1.050000,1.000000,1,same_source,0,1,5
+ffcitRgiNDs_watermark_pip,ffcitRgiNDs,watermark_pip,overlay,music live,test,154,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,154,ffcitRgiNDs,1.050000,1.000000,1,same_source,0,2,2
+2XYviYUkKAs_rotate_5,2XYviYUkKAs,rotate_5,spatial_geometry,wildlife,test,12,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,12,2XYviYUkKAs,1.050000,1.000000,1,same_source,0,2,0
+2XYviYUkKAs_saturation_50,2XYviYUkKAs,saturation_50,photometric,wildlife,test,12,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,12,2XYviYUkKAs,1.050000,1.000000,1,same_source,0,0,1
+2XYviYUkKAs_contrast_150,2XYviYUkKAs,contrast_150,photometric,wildlife,test,12,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,12,2XYviYUkKAs,1.050000,1.000000,1,same_source,0,0,0
+erXVBckvE1c_bright_p30,erXVBckvE1c,bright_p30,photometric,wildlife,test,150,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,150,erXVBckvE1c,1.050000,1.000000,1,same_source,0,0,0
+erXVBckvE1c_watermark_pip,erXVBckvE1c,watermark_pip,overlay,wildlife,test,150,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,150,erXVBckvE1c,1.050000,1.000000,1,same_source,0,0,0
+erXVBckvE1c_saturation_50,erXVBckvE1c,saturation_50,photometric,wildlife,test,150,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,150,erXVBckvE1c,1.050000,1.000000,1,same_source,0,0,0
+wZPKfybOpYc_rotate_5,wZPKfybOpYc,rotate_5,spatial_geometry,wildlife,test,207,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,207,wZPKfybOpYc,1.050000,1.000000,1,same_source,0,0,0
+wZPKfybOpYc_saturation_50,wZPKfybOpYc,saturation_50,photometric,wildlife,test,207,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,207,wZPKfybOpYc,1.050000,1.000000,1,same_source,0,0,0
+wZPKfybOpYc_h264_crf45,wZPKfybOpYc,h264_crf45,encoding,wildlife,test,207,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,207,wZPKfybOpYc,1.050000,1.000000,1,same_source,0,1,1
+kTE4jtp4W0I_h264_crf45,kTE4jtp4W0I,h264_crf45,encoding,wildlife,test,172,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,172,kTE4jtp4W0I,1.050000,1.000000,1,same_source,0,0,0
+kTE4jtp4W0I_bright_p30,kTE4jtp4W0I,bright_p30,photometric,wildlife,test,172,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,172,kTE4jtp4W0I,1.050000,1.000000,1,same_source,0,0,0
+kTE4jtp4W0I_blur_sigma5,kTE4jtp4W0I,blur_sigma5,spatial_quality,wildlife,test,172,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,172,kTE4jtp4W0I,1.050000,1.000000,1,same_source,0,0,0
+C58nv6TjODA_h264_crf45,C58nv6TjODA,h264_crf45,encoding,wildlife,test,58,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,58,C58nv6TjODA,1.050000,1.000000,1,same_source,0,1,0
+C58nv6TjODA_watermark_pip,C58nv6TjODA,watermark_pip,overlay,wildlife,test,58,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,58,C58nv6TjODA,1.050000,1.000000,1,same_source,0,1,0
+C58nv6TjODA_rotate_5,C58nv6TjODA,rotate_5,spatial_geometry,wildlife,test,58,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,58,C58nv6TjODA,1.050000,1.000000,1,same_source,0,1,0
+SaizmHvM0jU_blur_sigma5,SaizmHvM0jU,blur_sigma5,spatial_quality,wildlife,test,107,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,107,SaizmHvM0jU,1.050000,1.000000,1,same_source,0,0,0
+SaizmHvM0jU_contrast_150,SaizmHvM0jU,contrast_150,photometric,wildlife,test,107,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,107,SaizmHvM0jU,1.050000,1.000000,1,same_source,0,0,0
+SaizmHvM0jU_h264_crf45,SaizmHvM0jU,h264_crf45,encoding,wildlife,test,107,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,107,SaizmHvM0jU,1.050000,1.000000,1,same_source,0,0,0
+Zlqb4gkxOQA_contrast_150,Zlqb4gkxOQA,contrast_150,photometric,wildlife,test,132,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,132,Zlqb4gkxOQA,1.050000,1.000000,1,same_source,0,0,0
+Zlqb4gkxOQA_saturation_50,Zlqb4gkxOQA,saturation_50,photometric,wildlife,test,132,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,132,Zlqb4gkxOQA,1.050000,1.000000,1,same_source,0,0,0
+Zlqb4gkxOQA_watermark_pip,Zlqb4gkxOQA,watermark_pip,overlay,wildlife,test,132,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,132,Zlqb4gkxOQA,1.050000,1.000000,1,same_source,0,0,0
+TirQ9l1hPXQ_saturation_50,TirQ9l1hPXQ,saturation_50,photometric,wildlife,test,113,18,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,113,TirQ9l1hPXQ,1.050000,1.000000,1,same_source,0,4,11
+TirQ9l1hPXQ_rotate_5,TirQ9l1hPXQ,rotate_5,spatial_geometry,wildlife,test,113,15,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,113,TirQ9l1hPXQ,1.050000,1.000000,1,same_source,0,3,9
+TirQ9l1hPXQ_bright_p30,TirQ9l1hPXQ,bright_p30,photometric,wildlife,test,113,15,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,113,TirQ9l1hPXQ,1.050000,1.000000,1,same_source,0,4,9
+fOiZFC1_ieo_saturation_50,fOiZFC1_ieo,saturation_50,photometric,wildlife,test,152,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,152,fOiZFC1_ieo,1.050000,1.000000,1,same_source,0,1,1
+fOiZFC1_ieo_contrast_150,fOiZFC1_ieo,contrast_150,photometric,wildlife,test,152,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,152,fOiZFC1_ieo,1.050000,1.000000,1,same_source,0,0,2
+fOiZFC1_ieo_h264_crf45,fOiZFC1_ieo,h264_crf45,encoding,wildlife,test,152,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,152,fOiZFC1_ieo,1.050000,1.000000,1,same_source,0,3,4
+mxj3GvY_cDk_saturation_50,mxj3GvY_cDk,saturation_50,photometric,wildlife,test,178,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,178,mxj3GvY_cDk,1.050000,1.000000,1,same_source,0,3,0
+mxj3GvY_cDk_watermark_pip,mxj3GvY_cDk,watermark_pip,overlay,wildlife,test,178,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,178,mxj3GvY_cDk,1.050000,1.000000,1,same_source,0,2,1
+mxj3GvY_cDk_bright_p30,mxj3GvY_cDk,bright_p30,photometric,wildlife,test,178,9,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,178,mxj3GvY_cDk,1.050000,1.000000,1,same_source,0,0,6
+KOmtO5_9g_c_bright_p30,KOmtO5_9g_c,bright_p30,photometric,wildlife,test,84,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,84,KOmtO5_9g_c,1.050000,1.000000,1,same_source,0,2,0
+KOmtO5_9g_c_blur_sigma5,KOmtO5_9g_c,blur_sigma5,spatial_quality,wildlife,test,84,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,84,KOmtO5_9g_c,1.050000,1.000000,1,same_source,0,0,0
+KOmtO5_9g_c_contrast_150,KOmtO5_9g_c,contrast_150,photometric,wildlife,test,84,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,84,KOmtO5_9g_c,1.050000,1.000000,1,same_source,0,0,0
+_tOFt7sTHbU_blur_sigma5,_tOFt7sTHbU,blur_sigma5,spatial_quality,DIY tutorial,test,138,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,138,_tOFt7sTHbU,1.050000,1.000000,1,same_source,0,0,0
+_tOFt7sTHbU_watermark_pip,_tOFt7sTHbU,watermark_pip,overlay,DIY tutorial,test,138,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,138,_tOFt7sTHbU,1.050000,1.000000,1,same_source,0,8,2
+_tOFt7sTHbU_saturation_50,_tOFt7sTHbU,saturation_50,photometric,DIY tutorial,test,138,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,138,_tOFt7sTHbU,1.050000,1.000000,1,same_source,0,0,0
+IJacmqipTPY_h264_crf45,IJacmqipTPY,h264_crf45,encoding,DIY tutorial,test,77,11,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,77,IJacmqipTPY,1.000000,1.000000,0,same_source,0,1,6
+IJacmqipTPY_watermark_pip,IJacmqipTPY,watermark_pip,overlay,DIY tutorial,test,77,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,77,IJacmqipTPY,1.000000,1.000000,0,same_source,0,0,2
+IJacmqipTPY_contrast_150,IJacmqipTPY,contrast_150,photometric,DIY tutorial,test,77,13,4,0.25,0,0.533500,0.533500,0.533500,0,same_source,138,_tOFt7sTHbU,0.957785,0.957785,0,same_source,1,3,8
+gqWG41ADXgY_watermark_pip,gqWG41ADXgY,watermark_pip,overlay,DIY tutorial,test,159,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,159,gqWG41ADXgY,1.050000,1.000000,1,same_source,0,1,2
+gqWG41ADXgY_bright_p30,gqWG41ADXgY,bright_p30,photometric,DIY tutorial,test,159,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,159,gqWG41ADXgY,1.050000,1.000000,1,same_source,0,2,1
+gqWG41ADXgY_blur_sigma5,gqWG41ADXgY,blur_sigma5,spatial_quality,DIY tutorial,test,159,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,159,gqWG41ADXgY,1.050000,1.000000,1,same_source,0,2,1
+o32RmD4AFjY_bright_p30,o32RmD4AFjY,bright_p30,photometric,DIY tutorial,test,184,9,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,184,o32RmD4AFjY,1.050000,1.000000,1,same_source,0,3,3
+o32RmD4AFjY_blur_sigma5,o32RmD4AFjY,blur_sigma5,spatial_quality,DIY tutorial,test,184,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,184,o32RmD4AFjY,1.050000,1.000000,1,same_source,0,4,7
+o32RmD4AFjY_watermark_pip,o32RmD4AFjY,watermark_pip,overlay,DIY tutorial,test,184,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,184,o32RmD4AFjY,1.050000,1.000000,1,same_source,0,1,2
+3l_frT5T9JM_bright_p30,3l_frT5T9JM,bright_p30,photometric,DIY tutorial,test,18,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,18,3l_frT5T9JM,1.050000,1.000000,1,same_source,0,1,2
+3l_frT5T9JM_h264_crf45,3l_frT5T9JM,h264_crf45,encoding,DIY tutorial,test,18,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,18,3l_frT5T9JM,1.050000,1.000000,1,same_source,0,0,0
+3l_frT5T9JM_contrast_150,3l_frT5T9JM,contrast_150,photometric,DIY tutorial,test,18,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,18,3l_frT5T9JM,1.050000,1.000000,1,same_source,0,0,2
+FkMWjuQ1RKU_blur_sigma5,FkMWjuQ1RKU,blur_sigma5,spatial_quality,DIY tutorial,test,68,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,68,FkMWjuQ1RKU,1.050000,1.000000,1,same_source,0,0,0
+FkMWjuQ1RKU_h264_crf45,FkMWjuQ1RKU,h264_crf45,encoding,DIY tutorial,test,68,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,68,FkMWjuQ1RKU,1.050000,1.000000,1,same_source,0,2,4
+FkMWjuQ1RKU_watermark_pip,FkMWjuQ1RKU,watermark_pip,overlay,DIY tutorial,test,68,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,68,FkMWjuQ1RKU,1.050000,1.000000,1,same_source,0,0,0
+5N8i9H2rAgA_bright_p30,5N8i9H2rAgA,bright_p30,photometric,DIY tutorial,test,25,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,25,5N8i9H2rAgA,1.050000,1.000000,1,same_source,0,0,0
+5N8i9H2rAgA_blur_sigma5,5N8i9H2rAgA,blur_sigma5,spatial_quality,DIY tutorial,test,25,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,25,5N8i9H2rAgA,1.050000,1.000000,1,same_source,0,0,0
+5N8i9H2rAgA_watermark_pip,5N8i9H2rAgA,watermark_pip,overlay,DIY tutorial,test,25,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,25,5N8i9H2rAgA,1.050000,1.000000,1,same_source,0,1,3
+RZqKBDsUXzk_watermark_pip,RZqKBDsUXzk,watermark_pip,overlay,DIY tutorial,test,103,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,103,RZqKBDsUXzk,1.050000,1.000000,1,same_source,0,0,1
+RZqKBDsUXzk_h264_crf45,RZqKBDsUXzk,h264_crf45,encoding,DIY tutorial,test,103,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,103,RZqKBDsUXzk,1.050000,1.000000,1,same_source,0,1,1
+RZqKBDsUXzk_blur_sigma5,RZqKBDsUXzk,blur_sigma5,spatial_quality,DIY tutorial,test,103,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,103,RZqKBDsUXzk,1.050000,1.000000,1,same_source,0,1,1
+jo07zAnKodg_bright_p30,jo07zAnKodg,bright_p30,photometric,DIY tutorial,test,170,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,170,jo07zAnKodg,1.050000,1.000000,1,same_source,0,1,3
+jo07zAnKodg_contrast_150,jo07zAnKodg,contrast_150,photometric,DIY tutorial,test,170,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,170,jo07zAnKodg,1.050000,1.000000,1,same_source,0,1,4
+jo07zAnKodg_saturation_50,jo07zAnKodg,saturation_50,photometric,DIY tutorial,test,170,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,170,jo07zAnKodg,1.050000,1.000000,1,same_source,0,1,2
+n-uTeK0Vwow_rotate_5,n-uTeK0Vwow,rotate_5,spatial_geometry,DIY tutorial,test,180,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,180,n-uTeK0Vwow,1.050000,1.000000,1,same_source,0,2,0
+n-uTeK0Vwow_saturation_50,n-uTeK0Vwow,saturation_50,photometric,DIY tutorial,test,180,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,180,n-uTeK0Vwow,1.050000,1.000000,1,same_source,0,2,0
+n-uTeK0Vwow_contrast_150,n-uTeK0Vwow,contrast_150,photometric,DIY tutorial,test,180,4,1,1.0,1,0.680309,0.872123,0.915730,1,same_source,180,n-uTeK0Vwow,0.915730,0.872123,1,same_source,0,1,1
+ilfi9r6Q8Vo_h264_crf45,ilfi9r6Q8Vo,h264_crf45,encoding,DIY tutorial,test,167,2,1,1.0,1,1.000000,0.400000,0.420000,1,same_source,167,ilfi9r6Q8Vo,0.420000,0.400000,1,same_source,0,0,1
+ilfi9r6Q8Vo_watermark_pip,ilfi9r6Q8Vo,watermark_pip,overlay,DIY tutorial,test,167,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,167,ilfi9r6Q8Vo,1.050000,1.000000,1,same_source,0,2,2
+ilfi9r6Q8Vo_saturation_50,ilfi9r6Q8Vo,saturation_50,photometric,DIY tutorial,test,167,3,1,1.0,1,1.000000,0.400000,0.420000,1,same_source,167,ilfi9r6Q8Vo,0.420000,0.400000,1,same_source,0,1,1
+2AH--A8wcTc_saturation_50,2AH--A8wcTc,saturation_50,photometric,DIY tutorial,test,9,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,9,2AH--A8wcTc,1.050000,1.000000,1,same_source,0,0,0
+2AH--A8wcTc_watermark_pip,2AH--A8wcTc,watermark_pip,overlay,DIY tutorial,test,9,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,9,2AH--A8wcTc,1.050000,1.000000,1,same_source,0,0,0
+2AH--A8wcTc_blur_sigma5,2AH--A8wcTc,blur_sigma5,spatial_quality,DIY tutorial,test,9,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,9,2AH--A8wcTc,1.050000,1.000000,1,same_source,0,0,0
+ZBznPh51vvw_contrast_150,ZBznPh51vvw,contrast_150,photometric,city tour,test,130,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,130,ZBznPh51vvw,1.050000,1.000000,1,same_source,0,3,0
+ZBznPh51vvw_h264_crf45,ZBznPh51vvw,h264_crf45,encoding,city tour,test,130,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,130,ZBznPh51vvw,1.050000,1.000000,1,same_source,0,0,0
+ZBznPh51vvw_saturation_50,ZBznPh51vvw,saturation_50,photometric,city tour,test,130,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,130,ZBznPh51vvw,1.050000,1.000000,1,same_source,0,0,0
+NWIHICCRYOs_saturation_50,NWIHICCRYOs,saturation_50,photometric,city tour,test,90,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,90,NWIHICCRYOs,1.000000,1.000000,0,same_source,0,1,0
+NWIHICCRYOs_h264_crf45,NWIHICCRYOs,h264_crf45,encoding,city tour,test,90,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,90,NWIHICCRYOs,1.000000,1.000000,0,same_source,0,1,0
+NWIHICCRYOs_bright_p30,NWIHICCRYOs,bright_p30,photometric,city tour,test,90,7,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,90,NWIHICCRYOs,1.000000,1.000000,0,same_source,0,4,1
+52GbRnMYeY0_saturation_50,52GbRnMYeY0,saturation_50,photometric,city tour,test,22,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,22,52GbRnMYeY0,1.050000,1.000000,1,same_source,0,0,0
+52GbRnMYeY0_watermark_pip,52GbRnMYeY0,watermark_pip,overlay,city tour,test,22,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,22,52GbRnMYeY0,1.050000,1.000000,1,same_source,0,0,0
+52GbRnMYeY0_bright_p30,52GbRnMYeY0,bright_p30,photometric,city tour,test,22,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,22,52GbRnMYeY0,1.050000,1.000000,1,same_source,0,0,0
+I1a_UBrfdII_h264_crf45,I1a_UBrfdII,h264_crf45,encoding,city tour,test,75,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,75,I1a_UBrfdII,1.050000,1.000000,1,same_source,0,0,0
+I1a_UBrfdII_saturation_50,I1a_UBrfdII,saturation_50,photometric,city tour,test,75,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,75,I1a_UBrfdII,1.050000,1.000000,1,same_source,0,0,0
+I1a_UBrfdII_watermark_pip,I1a_UBrfdII,watermark_pip,overlay,city tour,test,75,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,75,I1a_UBrfdII,1.050000,1.000000,1,same_source,0,2,0
+Fzivlh14Igs_watermark_pip,Fzivlh14Igs,watermark_pip,overlay,city tour,test,69,6,2,0.5,0,0.089324,0.635730,0.667516,1,same_source,54,BYR92FF2mGE,0.748074,0.748074,0,same_source,1,0,4
+Fzivlh14Igs_rotate_5,Fzivlh14Igs,rotate_5,spatial_geometry,city tour,test,69,14,2,0.5,0,0.205919,0.682368,0.716486,1,same_source,209,x-MxkUSAZjI,0.765315,0.765315,0,same_source,1,1,12
+Fzivlh14Igs_saturation_50,Fzivlh14Igs,saturation_50,photometric,city tour,test,69,5,2,0.5,0,0.087575,0.635030,0.666781,1,same_source,54,BYR92FF2mGE,0.745971,0.745971,0,same_source,1,0,4
+1IoRFM92YQ8_rotate_5,1IoRFM92YQ8,rotate_5,spatial_geometry,city tour,test,5,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,5,1IoRFM92YQ8,1.050000,1.000000,1,same_source,0,0,5
+1IoRFM92YQ8_watermark_pip,1IoRFM92YQ8,watermark_pip,overlay,city tour,test,5,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,5,1IoRFM92YQ8,1.050000,1.000000,1,same_source,0,0,4
+WsHs93D4Vq0_bright_p30,WsHs93D4Vq0,bright_p30,photometric,city tour,test,118,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,118,WsHs93D4Vq0,1.050000,1.000000,1,same_source,0,2,0
+WsHs93D4Vq0_saturation_50,WsHs93D4Vq0,saturation_50,photometric,city tour,test,118,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,118,WsHs93D4Vq0,1.050000,1.000000,1,same_source,0,0,0
+WsHs93D4Vq0_blur_sigma5,WsHs93D4Vq0,blur_sigma5,spatial_quality,city tour,test,118,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,118,WsHs93D4Vq0,1.050000,1.000000,1,same_source,0,0,0
+3F932ujumWM_blur_sigma5,3F932ujumWM,blur_sigma5,spatial_quality,city tour,test,16,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,16,3F932ujumWM,1.050000,1.000000,1,same_source,0,3,0
+3F932ujumWM_saturation_50,3F932ujumWM,saturation_50,photometric,city tour,test,16,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,16,3F932ujumWM,1.050000,1.000000,1,same_source,0,3,0
+3F932ujumWM_h264_crf45,3F932ujumWM,h264_crf45,encoding,city tour,test,16,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,16,3F932ujumWM,1.050000,1.000000,1,same_source,0,0,0
+plN-CMVHD-Q_blur_sigma5,plN-CMVHD-Q,blur_sigma5,spatial_quality,city tour,test,189,10,1,1.0,1,1.000000,0.977730,1.026616,1,same_source,189,plN-CMVHD-Q,1.026616,0.977730,1,same_source,0,3,2
+plN-CMVHD-Q_saturation_50,plN-CMVHD-Q,saturation_50,photometric,city tour,test,189,11,1,1.0,1,1.000000,0.977730,1.026616,1,same_source,189,plN-CMVHD-Q,1.026616,0.977730,1,same_source,0,4,2
+plN-CMVHD-Q_bright_p30,plN-CMVHD-Q,bright_p30,photometric,city tour,test,189,16,1,1.0,1,1.000000,0.977730,1.026616,1,same_source,189,plN-CMVHD-Q,1.026616,0.977730,1,same_source,0,1,9
+QWH6UyPO_7A_watermark_pip,QWH6UyPO_7A,watermark_pip,overlay,city tour,test,99,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,99,QWH6UyPO_7A,1.050000,1.000000,1,same_source,0,0,1
+QWH6UyPO_7A_saturation_50,QWH6UyPO_7A,saturation_50,photometric,city tour,test,99,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,99,QWH6UyPO_7A,1.050000,1.000000,1,same_source,0,2,0
+QWH6UyPO_7A_blur_sigma5,QWH6UyPO_7A,blur_sigma5,spatial_quality,city tour,test,99,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,99,QWH6UyPO_7A,1.050000,1.000000,1,same_source,0,1,1
+h6BC2pjVUtI_blur_sigma5,h6BC2pjVUtI,blur_sigma5,spatial_quality,city tour,test,161,7,1,1.0,1,1.000000,0.783481,0.822655,1,same_source,161,h6BC2pjVUtI,0.822655,0.783481,1,same_source,0,4,2
+h6BC2pjVUtI_contrast_150,h6BC2pjVUtI,contrast_150,photometric,city tour,test,161,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,161,h6BC2pjVUtI,1.050000,1.000000,1,same_source,0,0,0
+h6BC2pjVUtI_bright_p30,h6BC2pjVUtI,bright_p30,photometric,city tour,test,161,4,1,1.0,1,1.000000,0.783481,0.822655,1,same_source,161,h6BC2pjVUtI,0.822655,0.783481,1,same_source,0,2,1
+8YyIzv3Ibp4_bright_p30,8YyIzv3Ibp4,bright_p30,photometric,fitness workout,test,44,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,44,8YyIzv3Ibp4,1.050000,1.000000,1,same_source,0,0,0
+8YyIzv3Ibp4_contrast_150,8YyIzv3Ibp4,contrast_150,photometric,fitness workout,test,44,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,44,8YyIzv3Ibp4,1.050000,1.000000,1,same_source,0,0,0
+8YyIzv3Ibp4_blur_sigma5,8YyIzv3Ibp4,blur_sigma5,spatial_quality,fitness workout,test,44,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,44,8YyIzv3Ibp4,1.050000,1.000000,1,same_source,0,0,0
+aqS52AbKFTE_blur_sigma5,aqS52AbKFTE,blur_sigma5,spatial_quality,fitness workout,test,139,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,139,aqS52AbKFTE,1.050000,1.000000,1,same_source,0,1,5
+aqS52AbKFTE_saturation_50,aqS52AbKFTE,saturation_50,photometric,fitness workout,test,139,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,139,aqS52AbKFTE,1.050000,1.000000,1,same_source,0,1,3
+aqS52AbKFTE_bright_p30,aqS52AbKFTE,bright_p30,photometric,fitness workout,test,139,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,139,aqS52AbKFTE,1.050000,1.000000,1,same_source,0,2,4
+XQGmB3DpS2k_blur_sigma5,XQGmB3DpS2k,blur_sigma5,spatial_quality,fitness workout,test,122,18,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,122,XQGmB3DpS2k,1.050000,1.000000,1,same_source,0,11,6
+XQGmB3DpS2k_saturation_50,XQGmB3DpS2k,saturation_50,photometric,fitness workout,test,122,20,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,122,XQGmB3DpS2k,1.050000,1.000000,1,same_source,0,4,14
+XQGmB3DpS2k_contrast_150,XQGmB3DpS2k,contrast_150,photometric,fitness workout,test,122,11,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,122,XQGmB3DpS2k,1.050000,1.000000,1,same_source,0,7,3
+nPkAej6AROE_watermark_pip,nPkAej6AROE,watermark_pip,overlay,fitness workout,test,182,13,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,182,nPkAej6AROE,1.050000,1.000000,1,same_source,0,8,3
+nPkAej6AROE_bright_p30,nPkAej6AROE,bright_p30,photometric,fitness workout,test,182,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,182,nPkAej6AROE,1.050000,1.000000,1,same_source,0,5,0
+nPkAej6AROE_h264_crf45,nPkAej6AROE,h264_crf45,encoding,fitness workout,test,182,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,182,nPkAej6AROE,1.050000,1.000000,1,same_source,0,5,0
+PbtkkwIeH4s_saturation_50,PbtkkwIeH4s,saturation_50,photometric,fitness workout,test,98,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,98,PbtkkwIeH4s,1.050000,1.000000,1,same_source,0,1,1
+PbtkkwIeH4s_blur_sigma5,PbtkkwIeH4s,blur_sigma5,spatial_quality,fitness workout,test,98,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,98,PbtkkwIeH4s,1.050000,1.000000,1,same_source,0,0,3
+PbtkkwIeH4s_bright_p30,PbtkkwIeH4s,bright_p30,photometric,fitness workout,test,98,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,98,PbtkkwIeH4s,1.050000,1.000000,1,same_source,0,0,3
+2f461w0UOFc_blur_sigma5,2f461w0UOFc,blur_sigma5,spatial_quality,fitness workout,test,14,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,14,2f461w0UOFc,1.050000,1.000000,1,same_source,0,1,0
+2f461w0UOFc_bright_p30,2f461w0UOFc,bright_p30,photometric,fitness workout,test,14,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,14,2f461w0UOFc,1.050000,1.000000,1,same_source,0,1,0
+2f461w0UOFc_watermark_pip,2f461w0UOFc,watermark_pip,overlay,fitness workout,test,14,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,14,2f461w0UOFc,1.050000,1.000000,1,same_source,0,1,0
+pbXc5E2tHOE_saturation_50,pbXc5E2tHOE,saturation_50,photometric,fitness workout,test,187,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,187,pbXc5E2tHOE,1.050000,1.000000,1,same_source,0,0,0
+pbXc5E2tHOE_blur_sigma5,pbXc5E2tHOE,blur_sigma5,spatial_quality,fitness workout,test,187,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,187,pbXc5E2tHOE,1.050000,1.000000,1,same_source,0,0,0
+pbXc5E2tHOE_h264_crf45,pbXc5E2tHOE,h264_crf45,encoding,fitness workout,test,187,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,187,pbXc5E2tHOE,1.050000,1.000000,1,same_source,0,0,0
+RNMhjDPk4s_saturation_50,RNMhjDPk4s,saturation_50,photometric,fitness workout,test,102,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,102,RNMhjDPk4s,1.050000,1.000000,1,same_source,0,2,0
+RNMhjDPk4s_rotate_5,RNMhjDPk4s,rotate_5,spatial_geometry,fitness workout,test,102,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,102,RNMhjDPk4s,1.050000,1.000000,1,same_source,0,1,0
+RNMhjDPk4s_contrast_150,RNMhjDPk4s,contrast_150,photometric,fitness workout,test,102,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,102,RNMhjDPk4s,1.050000,1.000000,1,same_source,0,2,0
+46Ae9zoLEcg_bright_p30,46Ae9zoLEcg,bright_p30,photometric,fitness workout,test,20,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,20,46Ae9zoLEcg,1.050000,1.000000,1,same_source,0,0,0
+46Ae9zoLEcg_rotate_5,46Ae9zoLEcg,rotate_5,spatial_geometry,fitness workout,test,20,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,20,46Ae9zoLEcg,1.050000,1.000000,1,same_source,0,0,0
+46Ae9zoLEcg_saturation_50,46Ae9zoLEcg,saturation_50,photometric,fitness workout,test,20,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,20,46Ae9zoLEcg,1.050000,1.000000,1,same_source,0,0,0
+BAOpMmOB2bU_blur_sigma5,BAOpMmOB2bU,blur_sigma5,spatial_quality,fitness workout,test,51,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,51,BAOpMmOB2bU,1.050000,1.000000,1,same_source,0,0,0
+BAOpMmOB2bU_contrast_150,BAOpMmOB2bU,contrast_150,photometric,fitness workout,test,51,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,51,BAOpMmOB2bU,1.050000,1.000000,1,same_source,0,1,0
+BAOpMmOB2bU_watermark_pip,BAOpMmOB2bU,watermark_pip,overlay,fitness workout,test,51,4,1,1.0,1,1.000000,0.991260,1.040823,1,same_source,51,BAOpMmOB2bU,1.040823,0.991260,1,same_source,0,1,2
+N5hHGscHU6g_bright_p30,N5hHGscHU6g,bright_p30,photometric,fitness workout,test,89,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,89,N5hHGscHU6g,1.050000,1.000000,1,same_source,0,3,2
+N5hHGscHU6g_watermark_pip,N5hHGscHU6g,watermark_pip,overlay,fitness workout,test,89,21,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,89,N5hHGscHU6g,1.050000,1.000000,1,same_source,0,3,11
+N5hHGscHU6g_saturation_50,N5hHGscHU6g,saturation_50,photometric,fitness workout,test,89,10,1,1.0,1,0.925956,0.970382,1.018901,1,same_source,89,N5hHGscHU6g,1.018901,0.970382,1,same_source,0,3,3
+2AH--A8wcTc_speed_0_75x,2AH--A8wcTc,speed_0_75x,temporal_speed,DIY tutorial,test,9,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,9,2AH--A8wcTc,1.050000,1.000000,1,same_source,0,0,0
+3l_frT5T9JM_trim_70pct,3l_frT5T9JM,trim_70pct,temporal_trim,DIY tutorial,test,18,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,18,3l_frT5T9JM,1.050000,1.000000,1,same_source,0,2,3
+5N8i9H2rAgA_speed_1_5x,5N8i9H2rAgA,speed_1_5x,temporal_speed,DIY tutorial,test,25,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,25,5N8i9H2rAgA,1.000000,1.000000,0,same_source,0,0,0
+FkMWjuQ1RKU_speed_0_75x,FkMWjuQ1RKU,speed_0_75x,temporal_speed,DIY tutorial,test,68,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,68,FkMWjuQ1RKU,1.000000,1.000000,0,same_source,0,0,0
+IJacmqipTPY_trim_70pct,IJacmqipTPY,trim_70pct,temporal_trim,DIY tutorial,test,77,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,77,IJacmqipTPY,1.000000,1.000000,0,same_source,0,1,2
+RZqKBDsUXzk_speed_1_5x,RZqKBDsUXzk,speed_1_5x,temporal_speed,DIY tutorial,test,103,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,103,RZqKBDsUXzk,1.000000,1.000000,0,same_source,0,0,1
+_tOFt7sTHbU_speed_1_5x,_tOFt7sTHbU,speed_1_5x,temporal_speed,DIY tutorial,test,138,6,1,1.0,1,1.000000,0.595513,0.595513,0,same_source,138,_tOFt7sTHbU,0.595513,0.595513,0,same_source,0,0,2
+gqWG41ADXgY_trim_70pct,gqWG41ADXgY,trim_70pct,temporal_trim,DIY tutorial,test,159,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,159,gqWG41ADXgY,1.050000,1.000000,1,same_source,0,2,0
+ilfi9r6Q8Vo_speed_0_75x,ilfi9r6Q8Vo,speed_0_75x,temporal_speed,DIY tutorial,test,167,6,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,167,ilfi9r6Q8Vo,1.000000,1.000000,0,same_source,0,0,4
+jo07zAnKodg_trim_70pct,jo07zAnKodg,trim_70pct,temporal_trim,DIY tutorial,test,170,7,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,170,jo07zAnKodg,1.050000,1.000000,1,same_source,0,2,4
+n-uTeK0Vwow_speed_0_75x,n-uTeK0Vwow,speed_0_75x,temporal_speed,DIY tutorial,test,180,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,180,n-uTeK0Vwow,1.000000,1.000000,0,same_source,0,2,0
+o32RmD4AFjY_trim_70pct,o32RmD4AFjY,trim_70pct,temporal_trim,DIY tutorial,test,184,9,5,0.2,0,0.388019,0.388019,0.388019,0,same_source,6,1Wba5BJDXFo,0.959489,0.959489,0,same_source,1,1,7
+2AH--A8wcTc_speed_1_5x,2AH--A8wcTc,speed_1_5x,temporal_speed,DIY tutorial,test,9,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,9,2AH--A8wcTc,1.000000,1.000000,0,same_source,0,0,1
+3l_frT5T9JM_speed_0_75x,3l_frT5T9JM,speed_0_75x,temporal_speed,DIY tutorial,test,18,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,18,3l_frT5T9JM,1.000000,1.000000,0,same_source,0,0,0
+5N8i9H2rAgA_trim_70pct,5N8i9H2rAgA,trim_70pct,temporal_trim,DIY tutorial,test,25,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,25,5N8i9H2rAgA,1.050000,1.000000,1,same_source,0,2,0
+1IoRFM92YQ8_speed_0_75x,1IoRFM92YQ8,speed_0_75x,temporal_speed,city tour,test,5,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,5,1IoRFM92YQ8,1.000000,1.000000,0,same_source,0,0,3
+3F932ujumWM_speed_0_75x,3F932ujumWM,speed_0_75x,temporal_speed,city tour,test,16,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,16,3F932ujumWM,1.000000,1.000000,0,same_source,0,3,0
+52GbRnMYeY0_trim_70pct,52GbRnMYeY0,trim_70pct,temporal_trim,city tour,test,22,19,1,1.0,1,1.000000,0.906380,0.951699,1,same_source,22,52GbRnMYeY0,0.951699,0.906380,1,same_source,0,4,12
+Fzivlh14Igs_trim_70pct,Fzivlh14Igs,trim_70pct,temporal_trim,city tour,test,69,5,1,1.0,1,0.876902,0.950761,0.950761,0,same_source,69,Fzivlh14Igs,0.950761,0.950761,0,same_source,1,0,5
+I1a_UBrfdII_speed_1_5x,I1a_UBrfdII,speed_1_5x,temporal_speed,city tour,test,75,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,75,I1a_UBrfdII,1.000000,1.000000,0,same_source,0,0,0
+NWIHICCRYOs_speed_0_75x,NWIHICCRYOs,speed_0_75x,temporal_speed,city tour,test,90,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,90,NWIHICCRYOs,1.000000,1.000000,0,same_source,0,2,0
+QWH6UyPO_7A_trim_70pct,QWH6UyPO_7A,trim_70pct,temporal_trim,city tour,test,99,7,1,1.0,1,1.000000,0.945107,0.992363,1,same_source,99,QWH6UyPO_7A,0.992363,0.945107,1,same_source,0,1,1
+WsHs93D4Vq0_speed_1_5x,WsHs93D4Vq0,speed_1_5x,temporal_speed,city tour,test,118,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,118,WsHs93D4Vq0,1.000000,1.000000,0,same_source,0,3,0
+ZBznPh51vvw_speed_0_75x,ZBznPh51vvw,speed_0_75x,temporal_speed,city tour,test,130,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,130,ZBznPh51vvw,1.000000,1.000000,0,same_source,0,1,0
+h6BC2pjVUtI_speed_1_5x,h6BC2pjVUtI,speed_1_5x,temporal_speed,city tour,test,161,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,161,h6BC2pjVUtI,1.000000,1.000000,0,same_source,0,0,0
+plN-CMVHD-Q_speed_0_75x,plN-CMVHD-Q,speed_0_75x,temporal_speed,city tour,test,189,14,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,189,plN-CMVHD-Q,1.000000,1.000000,0,same_source,0,3,3
+1IoRFM92YQ8_trim_70pct,1IoRFM92YQ8,trim_70pct,temporal_trim,city tour,test,5,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,5,1IoRFM92YQ8,1.050000,1.000000,1,same_source,0,2,3
+3F932ujumWM_speed_1_5x,3F932ujumWM,speed_1_5x,temporal_speed,city tour,test,16,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,16,3F932ujumWM,1.000000,1.000000,0,same_source,0,2,0
+52GbRnMYeY0_speed_1_5x,52GbRnMYeY0,speed_1_5x,temporal_speed,city tour,test,22,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,22,52GbRnMYeY0,1.000000,1.000000,0,same_source,0,0,0
+Fzivlh14Igs_speed_0_75x,Fzivlh14Igs,speed_0_75x,temporal_speed,city tour,test,69,5,2,0.5,0,0.167922,0.667169,0.667169,0,same_source,54,BYR92FF2mGE,0.772441,0.772441,0,same_source,1,0,5
+1pislWvNtEk_speed_1_5x,1pislWvNtEk,speed_1_5x,temporal_speed,cooking recipe,test,8,7,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,8,1pislWvNtEk,1.000000,1.000000,0,same_source,0,3,3
+5Nmi6BAVDN0_trim_70pct,5Nmi6BAVDN0,trim_70pct,temporal_trim,cooking recipe,test,26,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,26,5Nmi6BAVDN0,1.000000,1.000000,0,same_source,0,1,1
+5oI-qMCZ5dM_speed_1_5x,5oI-qMCZ5dM,speed_1_5x,temporal_speed,cooking recipe,test,28,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,28,5oI-qMCZ5dM,1.000000,1.000000,0,same_source,0,3,1
+8367_C74Wws_trim_70pct,8367_C74Wws,trim_70pct,temporal_trim,cooking recipe,test,42,6,2,0.5,0,1.000000,0.400000,0.400000,0,same_source,8,1pislWvNtEk,0.447880,0.447880,0,same_source,0,0,3
+BfbLpviMMRE_speed_0_75x,BfbLpviMMRE,speed_0_75x,temporal_speed,cooking recipe,test,56,15,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,56,BfbLpviMMRE,1.000000,1.000000,0,same_source,1,1,14
+C2xGnLZxZKQ_trim_70pct,C2xGnLZxZKQ,trim_70pct,temporal_trim,cooking recipe,test,57,8,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,57,C2xGnLZxZKQ,1.050000,1.000000,1,same_source,0,1,5
+GQvQAqIHRwU_speed_0_75x,GQvQAqIHRwU,speed_0_75x,temporal_speed,cooking recipe,test,70,12,1,1.0,1,1.000000,0.971152,0.971152,0,same_source,70,GQvQAqIHRwU,0.971152,0.971152,0,same_source,0,0,7
+YOOW7fwiKi0_speed_1_5x,YOOW7fwiKi0,speed_1_5x,temporal_speed,cooking recipe,test,126,12,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,126,YOOW7fwiKi0,1.000000,1.000000,0,same_source,0,4,6
+c6WcA_UGHcQ_speed_0_75x,c6WcA_UGHcQ,speed_0_75x,temporal_speed,cooking recipe,test,145,10,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,145,c6WcA_UGHcQ,1.000000,1.000000,0,same_source,1,1,8
+gcXcB_Sl4uw_trim_70pct,gcXcB_Sl4uw,trim_70pct,temporal_trim,cooking recipe,test,157,13,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,157,gcXcB_Sl4uw,1.050000,1.000000,1,same_source,0,4,6
+tnk6tS5CHTI_speed_0_75x,tnk6tS5CHTI,speed_0_75x,temporal_speed,cooking recipe,test,200,4,1,1.0,1,0.500000,0.800000,0.800000,0,same_source,200,tnk6tS5CHTI,0.800000,0.800000,0,same_source,0,1,1
+xdBYydajeGo_speed_1_5x,xdBYydajeGo,speed_1_5x,temporal_speed,cooking recipe,test,212,6,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,212,xdBYydajeGo,1.000000,1.000000,0,same_source,0,0,3
+1pislWvNtEk_trim_70pct,1pislWvNtEk,trim_70pct,temporal_trim,cooking recipe,test,8,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,8,1pislWvNtEk,1.050000,1.000000,1,same_source,0,1,7
+5Nmi6BAVDN0_speed_0_75x,5Nmi6BAVDN0,speed_0_75x,temporal_speed,cooking recipe,test,26,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,26,5Nmi6BAVDN0,1.000000,1.000000,0,same_source,0,3,0
+5oI-qMCZ5dM_trim_70pct,5oI-qMCZ5dM,trim_70pct,temporal_trim,cooking recipe,test,28,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,28,5oI-qMCZ5dM,1.050000,1.000000,1,same_source,0,7,1
+2f461w0UOFc_speed_1_5x,2f461w0UOFc,speed_1_5x,temporal_speed,fitness workout,test,14,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,14,2f461w0UOFc,1.000000,1.000000,0,same_source,0,1,0
+46Ae9zoLEcg_speed_1_5x,46Ae9zoLEcg,speed_1_5x,temporal_speed,fitness workout,test,20,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,20,46Ae9zoLEcg,1.000000,1.000000,0,same_source,0,0,0
+8YyIzv3Ibp4_speed_0_75x,8YyIzv3Ibp4,speed_0_75x,temporal_speed,fitness workout,test,44,3,1,1.0,1,1.000000,0.960798,0.960798,0,same_source,44,8YyIzv3Ibp4,0.960798,0.960798,0,same_source,0,1,0
+BAOpMmOB2bU_trim_70pct,BAOpMmOB2bU,trim_70pct,temporal_trim,fitness workout,test,51,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,51,BAOpMmOB2bU,1.050000,1.000000,1,same_source,0,1,1
+N5hHGscHU6g_speed_0_75x,N5hHGscHU6g,speed_0_75x,temporal_speed,fitness workout,test,89,11,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,89,N5hHGscHU6g,1.000000,1.000000,0,same_source,0,3,3
+PbtkkwIeH4s_speed_1_5x,PbtkkwIeH4s,speed_1_5x,temporal_speed,fitness workout,test,98,7,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,98,PbtkkwIeH4s,1.000000,1.000000,0,same_source,0,0,3
+RNMhjDPk4s_speed_0_75x,RNMhjDPk4s,speed_0_75x,temporal_speed,fitness workout,test,102,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,102,RNMhjDPk4s,1.000000,1.000000,0,same_source,0,1,1
+XQGmB3DpS2k_trim_70pct,XQGmB3DpS2k,trim_70pct,temporal_trim,fitness workout,test,122,15,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,122,XQGmB3DpS2k,1.050000,1.000000,1,same_source,0,1,11
+aqS52AbKFTE_speed_1_5x,aqS52AbKFTE,speed_1_5x,temporal_speed,fitness workout,test,139,6,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,139,aqS52AbKFTE,1.000000,1.000000,0,same_source,0,3,1
+nPkAej6AROE_speed_0_75x,nPkAej6AROE,speed_0_75x,temporal_speed,fitness workout,test,182,8,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,182,nPkAej6AROE,1.000000,1.000000,0,same_source,0,4,1
+pbXc5E2tHOE_trim_70pct,pbXc5E2tHOE,trim_70pct,temporal_trim,fitness workout,test,187,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,187,pbXc5E2tHOE,1.050000,1.000000,1,same_source,0,0,0
+2f461w0UOFc_trim_70pct,2f461w0UOFc,trim_70pct,temporal_trim,fitness workout,test,14,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,14,2f461w0UOFc,1.050000,1.000000,1,same_source,0,0,1
+46Ae9zoLEcg_speed_0_75x,46Ae9zoLEcg,speed_0_75x,temporal_speed,fitness workout,test,20,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,20,46Ae9zoLEcg,1.000000,1.000000,0,same_source,0,0,0
+8YyIzv3Ibp4_speed_1_5x,8YyIzv3Ibp4,speed_1_5x,temporal_speed,fitness workout,test,44,1,1,1.0,1,1.000000,0.700000,0.700000,0,same_source,44,8YyIzv3Ibp4,0.700000,0.700000,0,same_source,0,0,0
+BAOpMmOB2bU_speed_1_5x,BAOpMmOB2bU,speed_1_5x,temporal_speed,fitness workout,test,51,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,51,BAOpMmOB2bU,1.050000,1.000000,1,same_source,0,1,0
+N5hHGscHU6g_trim_70pct,N5hHGscHU6g,trim_70pct,temporal_trim,fitness workout,test,89,22,218,0.0045871559633027525,0,,,,0,non_source,20,46Ae9zoLEcg,0.788718,0.788718,0,same_source,1,5,15
+2HCY0u_csI4_speed_1_5x,2HCY0u_csI4,speed_1_5x,temporal_speed,gaming,test,10,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,10,2HCY0u_csI4,1.000000,1.000000,0,same_source,0,0,0
+8DggeG2pMU4_trim_70pct,8DggeG2pMU4,trim_70pct,temporal_trim,gaming,test,43,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,43,8DggeG2pMU4,1.050000,1.000000,1,same_source,0,0,0
+9jRcRJYmp1k_speed_1_5x,9jRcRJYmp1k,speed_1_5x,temporal_speed,gaming,test,47,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,47,9jRcRJYmp1k,1.000000,1.000000,0,same_source,0,0,0
+QzN1QcAcb2E_trim_70pct,QzN1QcAcb2E,trim_70pct,temporal_trim,gaming,test,100,2,1,1.0,1,1.000000,0.400000,0.420000,1,same_source,100,QzN1QcAcb2E,0.420000,0.400000,1,same_source,0,0,1
+SdgSnTDAnUA_speed_1_5x,SdgSnTDAnUA,speed_1_5x,temporal_speed,gaming,test,108,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,108,SdgSnTDAnUA,1.000000,1.000000,0,same_source,0,0,0
+XJhG1aC5dWs_speed_0_75x,XJhG1aC5dWs,speed_0_75x,temporal_speed,gaming,test,121,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,121,XJhG1aC5dWs,1.000000,1.000000,0,same_source,0,1,1
+Yld2TNWjGvY_trim_70pct,Yld2TNWjGvY,trim_70pct,temporal_trim,gaming,test,128,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,128,Yld2TNWjGvY,1.050000,1.000000,1,same_source,0,0,0
+_0uDlkzYzKc_speed_0_75x,_0uDlkzYzKc,speed_0_75x,temporal_speed,gaming,test,133,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,133,_0uDlkzYzKc,1.000000,1.000000,0,same_source,1,0,1
+bBHUA5uRooI_trim_70pct,bBHUA5uRooI,trim_70pct,temporal_trim,gaming,test,141,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,141,bBHUA5uRooI,1.050000,1.000000,1,same_source,0,0,0
+c2ukL_zjFCk_speed_1_5x,c2ukL_zjFCk,speed_1_5x,temporal_speed,gaming,test,143,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,143,c2ukL_zjFCk,1.000000,1.000000,0,same_source,0,1,2
+ilFaxg5q_1A_trim_70pct,ilFaxg5q_1A,trim_70pct,temporal_trim,gaming,test,166,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,166,ilFaxg5q_1A,1.050000,1.000000,1,same_source,0,0,0
+2HCY0u_csI4_speed_0_75x,2HCY0u_csI4,speed_0_75x,temporal_speed,gaming,test,10,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,10,2HCY0u_csI4,1.000000,1.000000,0,same_source,0,0,0
+8DggeG2pMU4_speed_1_5x,8DggeG2pMU4,speed_1_5x,temporal_speed,gaming,test,43,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,43,8DggeG2pMU4,1.000000,1.000000,0,same_source,0,0,0
+9jRcRJYmp1k_speed_0_75x,9jRcRJYmp1k,speed_0_75x,temporal_speed,gaming,test,47,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,47,9jRcRJYmp1k,1.000000,1.000000,0,same_source,0,0,0
+7_HstcdeaTk_trim_70pct,7_HstcdeaTk,trim_70pct,temporal_trim,history facts,test,36,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,36,7_HstcdeaTk,1.000000,1.000000,0,same_source,0,1,0
+T9QQ39beE60_trim_70pct,T9QQ39beE60,trim_70pct,temporal_trim,history facts,test,111,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,111,T9QQ39beE60,1.050000,1.000000,1,same_source,0,0,0
+TIztrPNcXVU_speed_1_5x,TIztrPNcXVU,speed_1_5x,temporal_speed,history facts,test,112,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,112,TIztrPNcXVU,1.000000,1.000000,0,same_source,0,0,0
+VSJzviqMO7k_speed_0_75x,VSJzviqMO7k,speed_0_75x,temporal_speed,history facts,test,116,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,116,VSJzviqMO7k,1.000000,1.000000,0,same_source,0,0,0
+chOZYtmloI4_speed_1_5x,chOZYtmloI4,speed_1_5x,temporal_speed,history facts,test,146,2,1,1.0,1,1.000000,0.700000,0.700000,0,same_source,146,chOZYtmloI4,0.700000,0.700000,0,same_source,0,0,0
+fky3d1Q-KeI_trim_70pct,fky3d1Q-KeI,trim_70pct,temporal_trim,history facts,test,155,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,155,fky3d1Q-KeI,1.050000,1.000000,1,same_source,0,1,1
+gfSha_pmIcU_speed_1_5x,gfSha_pmIcU,speed_1_5x,temporal_speed,history facts,test,158,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,158,gfSha_pmIcU,1.000000,1.000000,0,same_source,0,0,0
+hD-qoiF6msM_speed_0_75x,hD-qoiF6msM,speed_0_75x,temporal_speed,history facts,test,162,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,162,hD-qoiF6msM,1.000000,1.000000,0,same_source,0,0,0
+n0qaTHv1nMQ_speed_1_5x,n0qaTHv1nMQ,speed_1_5x,temporal_speed,history facts,test,181,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,181,n0qaTHv1nMQ,1.000000,1.000000,0,same_source,0,0,0
+s_gjeDXVJ6s_speed_0_75x,s_gjeDXVJ6s,speed_0_75x,temporal_speed,history facts,test,195,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,195,s_gjeDXVJ6s,1.000000,1.000000,0,same_source,0,0,0
+xcixR0tKGu0_trim_70pct,xcixR0tKGu0,trim_70pct,temporal_trim,history facts,test,211,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,211,xcixR0tKGu0,1.050000,1.000000,1,same_source,0,0,0
+7_HstcdeaTk_speed_1_5x,7_HstcdeaTk,speed_1_5x,temporal_speed,history facts,test,36,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,36,7_HstcdeaTk,1.000000,1.000000,0,same_source,0,0,0
+3aaDTSAYxg4_speed_1_5x,3aaDTSAYxg4,speed_1_5x,temporal_speed,music live,test,17,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,17,3aaDTSAYxg4,1.000000,1.000000,0,same_source,0,0,0
+5My4eQCH_1M_speed_1_5x,5My4eQCH_1M,speed_1_5x,temporal_speed,music live,test,24,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,24,5My4eQCH_1M,1.000000,1.000000,0,same_source,0,0,0
+Hq8gvBzHuwo_trim_70pct,Hq8gvBzHuwo,trim_70pct,temporal_trim,music live,test,74,13,7,0.14285714285714285,0,1.000000,0.400000,0.420000,1,same_source,5,1IoRFM92YQ8,0.811527,0.811527,0,same_source,0,1,9
+NgPckIb7Q6M_speed_1_5x,NgPckIb7Q6M,speed_1_5x,temporal_speed,music live,test,91,7,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,91,NgPckIb7Q6M,1.000000,1.000000,0,same_source,0,1,3
+RnDDQ9CY-1I_trim_70pct,RnDDQ9CY-1I,trim_70pct,temporal_trim,music live,test,106,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,106,RnDDQ9CY-1I,1.050000,1.000000,1,same_source,0,0,4
+ffcitRgiNDs_trim_70pct,ffcitRgiNDs,trim_70pct,temporal_trim,music live,test,154,9,1,1.0,1,1.000000,0.970395,1.018914,1,same_source,154,ffcitRgiNDs,1.018914,0.970395,1,same_source,0,1,7
+l5mkiynX-j0_speed_1_5x,l5mkiynX-j0,speed_1_5x,temporal_speed,music live,test,174,12,6,0.16666666666666666,0,0.998828,0.553745,0.553745,0,same_source,175,l62Khmm5SrI,0.788003,0.788003,0,same_source,1,0,10
+ut_x4g8mhk8_trim_70pct,ut_x4g8mhk8,trim_70pct,temporal_trim,music live,test,204,6,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,204,ut_x4g8mhk8,1.050000,1.000000,1,same_source,0,1,4
+3aaDTSAYxg4_speed_0_75x,3aaDTSAYxg4,speed_0_75x,temporal_speed,music live,test,17,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,17,3aaDTSAYxg4,1.000000,1.000000,0,same_source,0,0,1
+5My4eQCH_1M_trim_70pct,5My4eQCH_1M,trim_70pct,temporal_trim,music live,test,24,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,24,5My4eQCH_1M,1.050000,1.000000,1,same_source,0,0,0
+Hq8gvBzHuwo_speed_1_5x,Hq8gvBzHuwo,speed_1_5x,temporal_speed,music live,test,74,9,5,0.2,0,1.000000,0.450976,0.450976,0,same_source,5,1IoRFM92YQ8,0.610803,0.610803,0,same_source,0,1,6
+NgPckIb7Q6M_speed_0_75x,NgPckIb7Q6M,speed_0_75x,temporal_speed,music live,test,91,6,1,1.0,1,1.000000,0.983809,0.983809,0,same_source,91,NgPckIb7Q6M,0.983809,0.983809,0,same_source,0,0,3
+RnDDQ9CY-1I_speed_1_5x,RnDDQ9CY-1I,speed_1_5x,temporal_speed,music live,test,106,6,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,106,RnDDQ9CY-1I,1.000000,1.000000,0,same_source,0,0,4
+ffcitRgiNDs_speed_1_5x,ffcitRgiNDs,speed_1_5x,temporal_speed,music live,test,154,10,1,1.0,1,1.000000,0.939247,0.939247,0,same_source,154,ffcitRgiNDs,0.939247,0.939247,0,same_source,1,1,9
+l5mkiynX-j0_speed_0_75x,l5mkiynX-j0,speed_0_75x,temporal_speed,music live,test,174,12,1,1.0,1,1.000000,0.995509,0.995509,0,same_source,174,l5mkiynX-j0,0.995509,0.995509,0,same_source,0,2,7
+Dd_HNceT7Ks_speed_0_75x,Dd_HNceT7Ks,speed_0_75x,temporal_speed,nature documentary,test,63,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,63,Dd_HNceT7Ks,1.000000,1.000000,0,same_source,0,2,0
+K_Ndk6gPy0M_trim_70pct,K_Ndk6gPy0M,trim_70pct,temporal_trim,nature documentary,test,85,4,1,1.0,1,1.000000,0.936890,0.983734,1,same_source,85,K_Ndk6gPy0M,0.983734,0.936890,1,same_source,0,1,0
+KgB3atAavuM_speed_1_5x,KgB3atAavuM,speed_1_5x,temporal_speed,nature documentary,test,86,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,86,KgB3atAavuM,1.000000,1.000000,0,same_source,0,0,0
+RbY3AlaEUGI_speed_0_75x,RbY3AlaEUGI,speed_0_75x,temporal_speed,nature documentary,test,105,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,105,RbY3AlaEUGI,1.000000,1.000000,0,same_source,0,0,0
+Y0qY-aO-r_k_trim_70pct,Y0qY-aO-r_k,trim_70pct,temporal_trim,nature documentary,test,124,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,124,Y0qY-aO-r_k,1.000000,1.000000,0,same_source,0,0,0
+YPXriXVLsWA_speed_1_5x,YPXriXVLsWA,speed_1_5x,temporal_speed,nature documentary,test,127,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,127,YPXriXVLsWA,1.000000,1.000000,0,same_source,0,0,0
+h5wx1te_MLI_speed_0_75x,h5wx1te_MLI,speed_0_75x,temporal_speed,nature documentary,test,160,6,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,160,h5wx1te_MLI,1.000000,1.000000,0,same_source,1,0,5
+zLq4CeDo8oI_trim_70pct,zLq4CeDo8oI,trim_70pct,temporal_trim,nature documentary,test,215,2,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,215,zLq4CeDo8oI,1.050000,1.000000,1,same_source,0,0,0
+Dd_HNceT7Ks_trim_70pct,Dd_HNceT7Ks,trim_70pct,temporal_trim,nature documentary,test,63,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,63,Dd_HNceT7Ks,1.050000,1.000000,1,same_source,0,2,0
+K_Ndk6gPy0M_speed_1_5x,K_Ndk6gPy0M,speed_1_5x,temporal_speed,nature documentary,test,85,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,85,K_Ndk6gPy0M,1.000000,1.000000,0,same_source,0,0,0
+KgB3atAavuM_speed_0_75x,KgB3atAavuM,speed_0_75x,temporal_speed,nature documentary,test,86,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,86,KgB3atAavuM,1.000000,1.000000,0,same_source,0,0,0
+RbY3AlaEUGI_trim_70pct,RbY3AlaEUGI,trim_70pct,temporal_trim,nature documentary,test,105,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,105,RbY3AlaEUGI,1.050000,1.000000,1,same_source,0,0,0
+Y0qY-aO-r_k_speed_1_5x,Y0qY-aO-r_k,speed_1_5x,temporal_speed,nature documentary,test,124,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,124,Y0qY-aO-r_k,1.000000,1.000000,0,same_source,0,0,0
+YPXriXVLsWA_speed_0_75x,YPXriXVLsWA,speed_0_75x,temporal_speed,nature documentary,test,127,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,127,YPXriXVLsWA,1.000000,1.000000,0,same_source,0,0,0
+h5wx1te_MLI_trim_70pct,h5wx1te_MLI,trim_70pct,temporal_trim,nature documentary,test,160,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,160,h5wx1te_MLI,1.050000,1.000000,1,same_source,0,3,1
+05vfNWH3_QM_trim_70pct,05vfNWH3_QM,trim_70pct,temporal_trim,science experiment,test,0,16,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,0,05vfNWH3_QM,1.050000,1.000000,1,same_source,0,1,10
+6xHbTYCOUMc_speed_0_75x,6xHbTYCOUMc,speed_0_75x,temporal_speed,science experiment,test,33,4,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,33,6xHbTYCOUMc,1.050000,1.000000,1,same_source,0,0,0
+7dkmP3gSqHA_speed_1_5x,7dkmP3gSqHA,speed_1_5x,temporal_speed,science experiment,test,37,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,37,7dkmP3gSqHA,1.050000,1.000000,1,same_source,0,0,0
+9wSJ4_mZAN4_trim_70pct,9wSJ4_mZAN4,trim_70pct,temporal_trim,science experiment,test,49,10,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,49,9wSJ4_mZAN4,1.050000,1.000000,1,same_source,0,5,3
+F29iQ7FRRSI_speed_0_75x,F29iQ7FRRSI,speed_0_75x,temporal_speed,science experiment,test,67,10,218,0.0045871559633027525,0,,,,0,non_source,205,v2oHa5oxM00,0.865142,0.865142,0,same_source,1,5,5
+HftB2QbBfmg_trim_70pct,HftB2QbBfmg,trim_70pct,temporal_trim,science experiment,test,72,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,72,HftB2QbBfmg,1.050000,1.000000,1,same_source,0,0,0
+Ipd3YscHOV8_speed_1_5x,Ipd3YscHOV8,speed_1_5x,temporal_speed,science experiment,test,78,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,78,Ipd3YscHOV8,1.000000,1.000000,0,same_source,0,0,0
+SiTgNVoVLy8_speed_1_5x,SiTgNVoVLy8,speed_1_5x,temporal_speed,science experiment,test,110,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,110,SiTgNVoVLy8,1.000000,1.000000,0,same_source,0,0,0
+ZYqrLi_T0ds_speed_0_75x,ZYqrLi_T0ds,speed_0_75x,temporal_speed,science experiment,test,131,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,131,ZYqrLi_T0ds,1.000000,1.000000,0,same_source,0,0,0
+w3IzYOCsIdE_speed_0_75x,w3IzYOCsIdE,speed_0_75x,temporal_speed,science experiment,test,206,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,206,w3IzYOCsIdE,1.000000,1.000000,0,same_source,0,0,0
+xNN1kOHNvQ8_trim_70pct,xNN1kOHNvQ8,trim_70pct,temporal_trim,science experiment,test,210,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,210,xNN1kOHNvQ8,1.050000,1.000000,1,same_source,0,0,0
+zBbiaOI28s8_speed_1_5x,zBbiaOI28s8,speed_1_5x,temporal_speed,science experiment,test,214,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,214,zBbiaOI28s8,1.000000,1.000000,0,same_source,0,0,0
+05vfNWH3_QM_speed_0_75x,05vfNWH3_QM,speed_0_75x,temporal_speed,science experiment,test,0,15,1,1.0,1,0.982493,0.992997,0.992997,0,same_source,0,05vfNWH3_QM,0.992997,0.992997,0,same_source,0,1,12
+6xHbTYCOUMc_speed_1_5x,6xHbTYCOUMc,speed_1_5x,temporal_speed,science experiment,test,33,8,2,0.5,0,1.000000,0.513001,0.513001,0,same_source,29,5yHyXAE_xE0,0.727794,0.727794,0,same_source,1,5,2
+7dkmP3gSqHA_trim_70pct,7dkmP3gSqHA,trim_70pct,temporal_trim,science experiment,test,37,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,37,7dkmP3gSqHA,1.050000,1.000000,1,same_source,0,0,0
+3uI5VExg4LU_speed_1_5x,3uI5VExg4LU,speed_1_5x,temporal_speed,street interview,test,19,7,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,19,3uI5VExg4LU,1.000000,1.000000,0,same_source,0,0,0
+7BeNkaIqmco_speed_0_75x,7BeNkaIqmco,speed_0_75x,temporal_speed,street interview,test,35,12,1,1.0,1,0.989476,0.995790,0.995790,0,same_source,35,7BeNkaIqmco,0.995790,0.995790,0,same_source,0,1,0
+7mqV-DdhKLU_trim_70pct,7mqV-DdhKLU,trim_70pct,temporal_trim,street interview,test,40,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,40,7mqV-DdhKLU,1.000000,1.000000,0,same_source,0,3,0
+95_XPWO479M_speed_0_75x,95_XPWO479M,speed_0_75x,temporal_speed,street interview,test,46,7,1,1.0,1,1.000000,0.979450,0.979450,0,same_source,46,95_XPWO479M,0.979450,0.979450,0,same_source,0,2,0
+G_rZ7vbcd7Y_trim_70pct,G_rZ7vbcd7Y,trim_70pct,temporal_trim,street interview,test,71,9,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,71,G_rZ7vbcd7Y,1.000000,1.000000,0,same_source,0,0,0
+NrBdfuRUAkk_speed_1_5x,NrBdfuRUAkk,speed_1_5x,temporal_speed,street interview,test,92,10,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,92,NrBdfuRUAkk,1.000000,1.000000,0,same_source,0,1,7
+WsTCsInh5d4_trim_70pct,WsTCsInh5d4,trim_70pct,temporal_trim,street interview,test,119,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,119,WsTCsInh5d4,1.050000,1.000000,1,same_source,0,2,0
+hE4a7TMFsmc_speed_0_75x,hE4a7TMFsmc,speed_0_75x,temporal_speed,street interview,test,163,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,163,hE4a7TMFsmc,1.000000,1.000000,0,same_source,0,1,0
+oWOsJFGlaJ0_trim_70pct,oWOsJFGlaJ0,trim_70pct,temporal_trim,street interview,test,185,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,185,oWOsJFGlaJ0,1.000000,1.000000,0,same_source,0,1,0
+p1ipTOSixjM_speed_1_5x,p1ipTOSixjM,speed_1_5x,temporal_speed,street interview,test,186,11,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,186,p1ipTOSixjM,1.000000,1.000000,0,same_source,0,0,7
+wrScA3O5RV0_trim_70pct,wrScA3O5RV0,trim_70pct,temporal_trim,street interview,test,208,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,208,wrScA3O5RV0,1.050000,1.000000,1,same_source,0,0,0
+z3gKlcITj3c_speed_1_5x,z3gKlcITj3c,speed_1_5x,temporal_speed,street interview,test,213,7,1,1.0,1,0.953441,0.981376,0.981376,0,same_source,213,z3gKlcITj3c,0.981376,0.981376,0,same_source,0,1,0
+3uI5VExg4LU_trim_70pct,3uI5VExg4LU,trim_70pct,temporal_trim,street interview,test,19,16,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,19,3uI5VExg4LU,1.000000,1.000000,0,same_source,0,3,3
+7BeNkaIqmco_speed_1_5x,7BeNkaIqmco,speed_1_5x,temporal_speed,street interview,test,35,12,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,35,7BeNkaIqmco,1.000000,1.000000,0,same_source,0,2,0
+7mqV-DdhKLU_speed_0_75x,7mqV-DdhKLU,speed_0_75x,temporal_speed,street interview,test,40,9,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,40,7mqV-DdhKLU,1.000000,1.000000,0,same_source,0,0,0
+2aYek-IqKWQ_speed_0_75x,2aYek-IqKWQ,speed_0_75x,temporal_speed,travel vlog,test,13,8,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,13,2aYek-IqKWQ,1.000000,1.000000,0,same_source,0,5,2
+9o13uFvFPYk_trim_70pct,9o13uFvFPYk,trim_70pct,temporal_trim,travel vlog,test,48,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,48,9o13uFvFPYk,1.050000,1.000000,1,same_source,0,1,1
+CYKXQfJcRPI_trim_70pct,CYKXQfJcRPI,trim_70pct,temporal_trim,travel vlog,test,59,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,59,CYKXQfJcRPI,1.050000,1.000000,1,same_source,0,0,0
+K5KREigN1mU_speed_0_75x,K5KREigN1mU,speed_0_75x,temporal_speed,travel vlog,test,83,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,83,K5KREigN1mU,1.000000,1.000000,0,same_source,0,0,0
+_G0sZh8n-Ns_speed_1_5x,_G0sZh8n-Ns,speed_1_5x,temporal_speed,travel vlog,test,134,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,134,_G0sZh8n-Ns,1.000000,1.000000,0,same_source,0,0,0
+_Uda1bvNoYI_speed_0_75x,_Uda1bvNoYI,speed_0_75x,temporal_speed,travel vlog,test,136,3,1,1.0,1,1.000000,0.700000,0.700000,0,same_source,136,_Uda1bvNoYI,0.700000,0.700000,0,same_source,0,1,1
+b362V-Hhr7Q_trim_70pct,b362V-Hhr7Q,trim_70pct,temporal_trim,travel vlog,test,140,1,1,1.0,1,1.000000,0.700000,0.735000,1,same_source,140,b362V-Hhr7Q,0.735000,0.700000,1,same_source,0,0,0
+fSzVVTLqLjU_speed_1_5x,fSzVVTLqLjU,speed_1_5x,temporal_speed,travel vlog,test,153,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,153,fSzVVTLqLjU,1.000000,1.000000,0,same_source,0,0,0
+g02Xk_DKHuQ_speed_0_75x,g02Xk_DKHuQ,speed_0_75x,temporal_speed,travel vlog,test,156,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,156,g02Xk_DKHuQ,1.000000,1.000000,0,same_source,0,0,0
+u8szMytNRG4_speed_0_75x,u8szMytNRG4,speed_0_75x,temporal_speed,travel vlog,test,202,9,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,202,u8szMytNRG4,1.000000,1.000000,0,same_source,0,5,1
+uYHKbyiKYRk_trim_70pct,uYHKbyiKYRk,trim_70pct,temporal_trim,travel vlog,test,203,5,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,203,uYHKbyiKYRk,1.050000,1.000000,1,same_source,0,3,1
+zYTIGxbp54U_speed_1_5x,zYTIGxbp54U,speed_1_5x,temporal_speed,travel vlog,test,216,2,1,1.0,1,1.000000,0.700000,0.700000,0,same_source,216,zYTIGxbp54U,0.700000,0.700000,0,same_source,0,0,1
+2aYek-IqKWQ_trim_70pct,2aYek-IqKWQ,trim_70pct,temporal_trim,travel vlog,test,13,12,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,13,2aYek-IqKWQ,1.050000,1.000000,1,same_source,0,0,8
+9o13uFvFPYk_speed_0_75x,9o13uFvFPYk,speed_0_75x,temporal_speed,travel vlog,test,48,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,48,9o13uFvFPYk,1.000000,1.000000,0,same_source,0,1,0
+2XYviYUkKAs_trim_70pct,2XYviYUkKAs,trim_70pct,temporal_trim,wildlife,test,12,2,1,1.0,1,1.000000,0.400000,0.400000,0,same_source,12,2XYviYUkKAs,0.400000,0.400000,0,same_source,0,0,0
+C58nv6TjODA_trim_70pct,C58nv6TjODA,trim_70pct,temporal_trim,wildlife,test,58,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,58,C58nv6TjODA,1.050000,1.000000,1,same_source,0,1,0
+KOmtO5_9g_c_speed_0_75x,KOmtO5_9g_c,speed_0_75x,temporal_speed,wildlife,test,84,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,84,KOmtO5_9g_c,1.000000,1.000000,0,same_source,0,0,0
+SaizmHvM0jU_speed_1_5x,SaizmHvM0jU,speed_1_5x,temporal_speed,wildlife,test,107,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,107,SaizmHvM0jU,1.000000,1.000000,0,same_source,0,0,0
+TirQ9l1hPXQ_speed_0_75x,TirQ9l1hPXQ,speed_0_75x,temporal_speed,wildlife,test,113,6,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,113,TirQ9l1hPXQ,1.000000,1.000000,0,same_source,0,1,3
+Zlqb4gkxOQA_trim_70pct,Zlqb4gkxOQA,trim_70pct,temporal_trim,wildlife,test,132,1,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,132,Zlqb4gkxOQA,1.050000,1.000000,1,same_source,0,0,0
+erXVBckvE1c_speed_1_5x,erXVBckvE1c,speed_1_5x,temporal_speed,wildlife,test,150,1,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,150,erXVBckvE1c,1.000000,1.000000,0,same_source,0,0,0
+fOiZFC1_ieo_speed_0_75x,fOiZFC1_ieo,speed_0_75x,temporal_speed,wildlife,test,152,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,152,fOiZFC1_ieo,1.000000,1.000000,0,same_source,1,0,2
+kTE4jtp4W0I_trim_70pct,kTE4jtp4W0I,trim_70pct,temporal_trim,wildlife,test,172,3,1,1.0,1,1.000000,1.000000,1.050000,1,same_source,172,kTE4jtp4W0I,1.050000,1.000000,1,same_source,0,0,0
+mxj3GvY_cDk_speed_0_75x,mxj3GvY_cDk,speed_0_75x,temporal_speed,wildlife,test,178,4,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,178,mxj3GvY_cDk,1.000000,1.000000,0,same_source,0,1,1
+wZPKfybOpYc_speed_0_75x,wZPKfybOpYc,speed_0_75x,temporal_speed,wildlife,test,207,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,207,wZPKfybOpYc,1.000000,1.000000,0,same_source,0,0,0
+2XYviYUkKAs_speed_1_5x,2XYviYUkKAs,speed_1_5x,temporal_speed,wildlife,test,12,5,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,12,2XYviYUkKAs,1.000000,1.000000,0,same_source,0,4,0
+C58nv6TjODA_speed_0_75x,C58nv6TjODA,speed_0_75x,temporal_speed,wildlife,test,58,3,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,58,C58nv6TjODA,1.000000,1.000000,0,same_source,0,1,0
+KOmtO5_9g_c_speed_1_5x,KOmtO5_9g_c,speed_1_5x,temporal_speed,wildlife,test,84,2,1,1.0,1,1.000000,1.000000,1.000000,0,same_source,84,KOmtO5_9g_c,1.000000,1.000000,0,same_source,0,0,0

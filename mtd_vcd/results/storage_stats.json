@@ -1,0 +1,23 @@
+{
+  "per_video_definition": "shot boundaries + compact 7-field captions/keywords + aligned ASR shot text + fingerprint npz + float32 384-d visual shot vectors; keyword/BM25 posting overhead excluded",
+  "by_role": {
+    "ref": {
+      "n": 218,
+      "avg_kb": 52.13,
+      "median_kb": 44.71,
+      "total_gb": 0.0108
+    },
+    "query": {
+      "n": 933,
+      "avg_kb": 46.02,
+      "median_kb": 40.41,
+      "total_gb": 0.0409
+    },
+    "all": {
+      "n": 1151,
+      "avg_kb": 47.17,
+      "median_kb": 41.27,
+      "total_gb": 0.0518
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "caption_frame_extract_and_qwen": {
+    "n": 933,
+    "mean_sec": 46.792,
+    "median_sec": 44.41,
+    "p95_sec": 86.38
+  },
+  "audio_extract_vad_asr": {
+    "n": 925,
+    "mean_sec": 8.531,
+    "median_sec": 6.04,
+    "p95_sec": 25.65
+  },
+  "queries_with_fingerprint": 925,
+  "n_test_queries": 933,
+  "note": "Elapsed times are measured per video during offline query processing on the configured GPU; retrieval latency is reported separately in efficiency_retrieval.csv."
+}

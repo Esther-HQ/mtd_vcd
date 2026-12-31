@@ -1,0 +1,5 @@
+﻿config,alpha,delta,symmetric,test_mAP,test_Top1,test_Top3,test_Top10,test_candidate_recall,test_avg_candidates,test_n
+V (visual text only),0.0,0.0,0,0.977102,0.969589,0.978533,0.994633,0.994633,4.905,559
+V+S (visual + speech text),0.6,0.0,0,0.96995,0.958855,0.974955,0.994633,0.994633,4.905,559
+V+S+F one-way (full),0.6,0.05,0,0.971528,0.960644,0.976744,0.994633,0.994633,4.905,559
+V+S+F symmetric,0.3,0.2,1,0.983512,0.978533,0.985689,0.994633,0.994633,4.905,559

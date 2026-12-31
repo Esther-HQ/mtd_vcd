@@ -1,0 +1,18 @@
+{
+  "available": true,
+  "definition": "silent audio-present video = has audio track and Silero VAD returns zero speech segments",
+  "novad_input_window_seconds": [
+    30.0
+  ],
+  "audio_present_videos": 1141,
+  "audio_present_with_vad_speech": 1027,
+  "audio_present_vad_no_speech": 114,
+  "silent_audio_novad_run": 114,
+  "silent_audio_novad_nonempty": 86,
+  "silent_hallucination_rate_no_vad": 0.7543859649122807,
+  "no_audio_videos": 10,
+  "no_audio_vad_nonempty": 0,
+  "no_audio_no_vad_nonempty": 0,
+  "all_videos_vad_nonempty": 1025,
+  "all_videos_no_vad_nonempty": 86
+}
